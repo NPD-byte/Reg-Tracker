@@ -2154,10 +2154,12 @@ window.LAWS_DATA = [
   "pra": false,
   "ind": [
    "All sectors",
+   "Energy & utilities",
    "Financial services",
+   "Healthcare",
    "Public sector"
   ],
-  "sum": "Final Council approval Jun 29, 2026 (Parliament Jun 16): defers Annex III high-risk obligations to Dec 2, 2027 and Annex I to Aug 2, 2028, with targeted simplification and new prohibitions. Regulation (EU) 2026/1744 was published in the Official Journal on 24 July 2026 and entered into force three days later. Annex III high-risk obligations, which include creditworthiness assessment and life/health insurance risk assessment and pricing, now apply from 2 December 2027, and Annex I systems from 2 August 2028. The Article 4 AI-literacy duty is softened to taking measures to support literacy. Two prohibitions added by the Omnibus (non-consensual intimate deepfakes and CSAM) apply from 2 December 2026.",
+  "sum": "Final Council approval Jun 29, 2026 (Parliament Jun 16): defers Annex III high-risk obligations to Dec 2, 2027 and Annex I to Aug 2, 2028, with targeted simplification and new prohibitions. Regulation (EU) 2026/1744 was published in the Official Journal on 24 July 2026 and entered into force three days later. Annex III high-risk obligations, which include creditworthiness assessment and life/health insurance risk assessment and pricing, now apply from 2 December 2027, and Annex I systems from 2 August 2028. The Article 4 AI-literacy duty is softened to taking measures to support literacy. Two prohibitions added by the Omnibus (non-consensual intimate deepfakes and CSAM) apply from 2 December 2026. Sector effects: AI used as a safety component in managing electricity, gas, heating or water supply is high-risk under Annex III point 2 from 2 December 2027; AI medical devices fall under Annex I from 2 August 2028, and the separate MDR/IVDR revision may move them to sector-specific rules.",
   "src": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng/xhtml",
   "auth": "EU AI Office / national authorities",
   "pen": "Per amended AI Act",
@@ -2552,9 +2554,10 @@ window.LAWS_DATA = [
   "pra": false,
   "ind": [
    "All sectors",
+   "Healthcare",
    "Public sector"
   ],
-  "sum": "Reforms UK GDPR/PECR: recognized legitimate interests, relaxed ADM rules, digital verification services, smart data schemes. Core UK GDPR amendments commencing through 2026. From Sep 30, 2026 (Commencement No. 9 Regulations, SI 2026/1015) the ICO is a corporate Information Commission with a board; obligations, breach reporting and enforcement powers are unchanged. The automated decision-making provisions (new UK GDPR Arts 22A–22D) came into force on 5 February 2026 (SI 2026/82). The Information Commission published final guidance on automated decision-making on 9 December 2026, treating 'solely automated' as meaning no meaningful human involvement.",
+  "sum": "Reforms UK GDPR/PECR: recognized legitimate interests, relaxed ADM rules, digital verification services, smart data schemes. Core UK GDPR amendments commencing through 2026. From Sep 30, 2026 (Commencement No. 9 Regulations, SI 2026/1015) the ICO is a corporate Information Commission with a board; obligations, breach reporting and enforcement powers are unchanged. The automated decision-making provisions (new UK GDPR Arts 22A–22D) came into force on 5 February 2026 (SI 2026/82). The Information Commission published final guidance on automated decision-making on 9 December 2026, treating 'solely automated' as meaning no meaningful human involvement. For health and social care, section 121 lets the Secretary of State impose information standards on IT suppliers to health and care bodies, alongside the existing clinical safety standards DCB0129 and DCB0160.",
   "src": "https://www.legislation.gov.uk/ukpga/2025/18",
   "auth": "ICO",
   "pen": "UK GDPR-level fines (extended to PECR)",
@@ -6012,6 +6015,801 @@ window.LAWS_DATA = [
   "obl": "Inventory data for each system; impact assessment before implementation; follow state procurement and implementation policies.",
   "cl": [
    "A",
+   "C"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 246,
+  "n": "EU MDR/IVDR targeted revision (COM(2025) 1023)",
+  "j": "European Union",
+  "r": "eu-uk",
+  "c": "Medical Devices & Software",
+  "d": "cross",
+  "s": "Proposed",
+  "intro": "2025-12-16",
+  "eff": null,
+  "pra": false,
+  "ind": [
+   "Healthcare"
+  ],
+  "sum": "The Commission's December 2025 proposal simplifies the Medical Devices and IVD Regulations and changes how the AI Act applies to devices. The Council adopted its general approach on 8 December 2026, moving devices to Section B of AI Act Annex I with AI-specific sectoral rules; Parliament adopted its mandate on 16 December 2026. Trilogues begin in January 2027.",
+  "src": "https://data.consilium.europa.eu/doc/document/ST-16416-2026-INIT/en/pdf",
+  "auth": "European Commission; national competent authorities; notified bodies",
+  "pen": "Not yet in force; once adopted, MDR/IVDR penalties set by Member States",
+  "obl": "Under the Council text, MDR/IVDR would carry the requirements for AI-enabled devices (to be specified by July 2028), plus deployer requirements, AI reporting rules and minimum cybersecurity requirements with cyber incidents reported through vigilance.",
+  "cl": [
+   "A",
+   "R"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 247,
+  "n": "FDA draft guidance — AI-enabled device software functions (lifecycle and marketing submissions)",
+  "j": "US Federal",
+  "r": "us-federal",
+  "c": "Medical Devices & Software",
+  "d": "ai",
+  "s": "Proposed",
+  "intro": "2025-01-06",
+  "eff": null,
+  "pra": false,
+  "ind": [
+   "Healthcare"
+  ],
+  "sum": "Issued in January 2025, still a draft in December 2026, and the top priority on CDRH's FY2027 guidance agenda. Sets out what marketing submissions for AI-enabled device software should contain, using a total product lifecycle, risk-based approach.",
+  "src": "https://fda.gov/regulatory-information/search-fda-guidance-documents/artificial-intelligence-enabled-device-software-functions-lifecycle-management-and-marketing",
+  "auth": "FDA Center for Devices and Radiological Health",
+  "pen": "Not enforceable (guidance)",
+  "obl": "Describe the model, training and test data and their representativeness, validation and performance, bias analysis, human–AI workflow, labelling, cybersecurity and post-market monitoring in 510(k), De Novo and PMA submissions.",
+  "cl": [
+   "C",
+   "A"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 248,
+  "n": "FDA final guidance — Predetermined Change Control Plans for AI-enabled device software",
+  "j": "US Federal",
+  "r": "us-federal",
+  "c": "Medical Devices & Software",
+  "d": "ai",
+  "s": "In effect",
+  "intro": "2024-12-04",
+  "eff": "2025-08-18",
+  "pra": false,
+  "ind": [
+   "Healthcare"
+  ],
+  "sum": "Lets manufacturers get a change control plan authorised with a 510(k), De Novo or PMA so planned AI model changes can be made without a new submission each time. The current version is dated 18 August 2025, revising the December 2024 final guidance.",
+  "src": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/marketing-submission-recommendations-predetermined-change-control-plan-artificial",
+  "auth": "FDA CDRH",
+  "pen": "Not enforceable (guidance); unauthorised changes can make a device adulterated or misbranded",
+  "obl": "Describe planned modifications, the protocol for developing, validating and implementing them, and an impact assessment; changes outside the authorised plan need a new submission.",
+  "cl": [
+   "A",
+   "R"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 249,
+  "n": "FDA Clinical Decision Support Software guidance (revised January 2026)",
+  "j": "US Federal",
+  "r": "us-federal",
+  "c": "Medical Devices & Software",
+  "d": "ai",
+  "s": "In effect",
+  "intro": "2026-01-06",
+  "eff": null,
+  "pra": false,
+  "ind": [
+   "Healthcare"
+  ],
+  "sum": "Reissued in January 2026: explains which clinical decision support functions fall outside the device definition under the four criteria in FD&C Act section 520(o)(1)(E). Software failing any criterion, including patient-facing tools, remains a regulated device; the revision gives more weight to automation bias and time-critical use.",
+  "src": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/clinical-decision-support-software",
+  "auth": "FDA CDRH",
+  "pen": "Not enforceable (guidance); marketing an uncleared device breaches the FD&C Act",
+  "obl": "Assess each CDS or AI function against the four non-device criteria; seek device clearance where any criterion is not met.",
+  "cl": [
+   "C",
+   "R"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 250,
+  "n": "ACA Section 1557 — patient care decision support tools (45 CFR 92.210)",
+  "j": "US Federal",
+  "r": "us-federal",
+  "c": "AI & Automated Decisions",
+  "d": "ai",
+  "s": "In effect",
+  "intro": "2024-05-06",
+  "eff": "2025-05-01",
+  "pra": false,
+  "ind": [
+   "Healthcare"
+  ],
+  "sum": "Bars federally funded health programmes from discriminating through decision support tools, including AI; the duty to identify and mitigate discrimination risk has applied since 1 May 2025. HHS's June 2026 vacatur notice (gender identity provisions) does not include section 92.210.",
+  "src": "https://www.federalregister.gov/documents/2026/06/02/2026-11015/notice-of-vacatur-regarding-certain-provisions-of-the-2024-nondiscrimination-in-health-programs-and",
+  "auth": "HHS Office for Civil Rights",
+  "pen": "OCR enforcement; corrective action; possible loss of federal funding",
+  "obl": "Reasonable efforts to identify tools using race, colour, national origin, sex, age or disability as inputs, and ongoing mitigation of discrimination risk.",
+  "cl": [
+   "A",
+   "L",
+   "R"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 251,
+  "n": "ONC/ASTP HTI-5 — rollback of decision support transparency requirements",
+  "j": "US Federal",
+  "r": "us-federal",
+  "c": "AI in Healthcare",
+  "d": "ai",
+  "s": "In effect",
+  "intro": "2026-10-28",
+  "eff": "2026-12-28",
+  "pra": false,
+  "ind": [
+   "Healthcare"
+  ],
+  "sum": "Published 28 October 2026; from 28 December 2026 it removes HTI-1's source-attribute (model card) and intervention risk management requirements for predictive decision support in certified health IT, keeping the feedback requirement.",
+  "src": "https://www.akingump.com/en/insights/ai-law-and-regulation-tracker/onc-issues-hti-5-final-rule-removing-model-card-and-risk-management-requirements-for-predictive-decision-support-interventions",
+  "auth": "HHS ASTP/ONC",
+  "pen": "Suspension or termination of ONC certification for non-conformity",
+  "obl": "Certified health IT developers no longer supply the source attributes or risk management practices for predictive tools; users keep their Section 1557 bias duties.",
+  "cl": [
+   "C",
+   "A"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 252,
+  "n": "FDA medical device cybersecurity guidance (February 2026) and section 524B cyber device requirements",
+  "j": "US Federal",
+  "r": "us-federal",
+  "c": "Cybersecurity & Breach",
+  "d": "cyber",
+  "s": "In effect",
+  "intro": "2026-02-03",
+  "eff": "2026-02-03",
+  "pra": false,
+  "ind": [
+   "Healthcare"
+  ],
+  "sum": "Revised final guidance of 3 February 2026 covers cybersecurity design, labelling and quality system documentation in premarket submissions, and FDA's approach to the statutory cyber device requirements for connected software and AI devices.",
+  "src": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cybersecurity-medical-devices-quality-management-system-considerations-and-content-premarket",
+  "auth": "FDA CDRH",
+  "pen": "Refusal to accept submissions; non-compliance is a prohibited act",
+  "obl": "Post-market vulnerability plan, software bill of materials, secure development framework, threat modelling and a patching process in submissions.",
+  "cl": [
+   "A",
+   "R"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 253,
+  "n": "UK Medical Devices (Amendment and Transitional Provisions etc.) Regulations 2026 (draft)",
+  "j": "United Kingdom",
+  "r": "eu-uk",
+  "c": "Medical Devices & Software",
+  "d": "cross",
+  "s": "Proposed",
+  "intro": "2026-12-14",
+  "eff": null,
+  "pra": false,
+  "ind": [
+   "Healthcare"
+  ],
+  "sum": "Draft SI laid on 14 December 2026: overhauls GB pre-market rules with IMDRF-aligned classification including software rules, mandatory UDI, change control plans for software, and an international reliance route recognising US, Canadian and Australian authorisations. Most provisions would start six months after it is made.",
+  "src": "https://api.parliament.uk/procedure/WorkPackages/8302",
+  "auth": "MHRA; DHSC",
+  "pen": "Once in force, MHRA enforcement under the Medical Devices Regulations 2002",
+  "obl": "Re-check software and AI device classification; prepare UDI and registration data; use change control plans; use reliance routes once commenced.",
+  "cl": [
+   "A",
+   "R"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 254,
+  "n": "National Commission into the Regulation of AI in Healthcare — 44 recommendations accepted",
+  "j": "United Kingdom",
+  "r": "eu-uk",
+  "c": "AI Strategy / Framework",
+  "d": "ai",
+  "s": "In effect",
+  "intro": "2026-09-10",
+  "eff": null,
+  "pra": false,
+  "ind": [
+   "Healthcare"
+  ],
+  "sum": "The MHRA-convened Commission published 44 recommendations on 10 September 2026, all accepted by the Government on 6 October 2026: lifecycle regulation of AI medical devices, staged authorisation, clearer allocation of responsibility, patient notification and redress, and AI Airlock Phase 3. An implementation roadmap is due by spring 2027. Policy, not legislation.",
+  "src": "https://www.gov.uk/government/news/government-backs-recommendations-of-nhs-doctors-led-ai-commission",
+  "auth": "MHRA; DHSC",
+  "pen": "Not enforceable (policy)",
+  "obl": "No binding duties yet; expect continuous post-market monitoring, contracts allocating responsibilities between suppliers and NHS providers, routine notification to patients when AI is used, and an MHRA classification consultation in 2027.",
+  "cl": [
+   "E",
+   "A",
+   "C"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 255,
+  "n": "MHRA draft guidance on Predetermined Change Control Plans",
+  "j": "United Kingdom",
+  "r": "eu-uk",
+  "c": "Medical Devices & Software",
+  "d": "ai",
+  "s": "Proposed",
+  "intro": "2026-12-11",
+  "eff": null,
+  "pra": false,
+  "ind": [
+   "Healthcare"
+  ],
+  "sum": "Consultation open 11 December 2026 to 12 February 2027 on optional change control plans for software and AI medical devices and IVDs on the GB market; depends on the draft 2026 device regulations.",
+  "src": "https://www.gov.uk/government/consultations/draft-guidance-on-predetermined-change-control-plans-pccps",
+  "auth": "MHRA",
+  "pen": "Not enforceable (guidance)",
+  "obl": "Optional plans describing expected modifications or a bounded envelope of change with controls and monitoring; approved changes need no separate notification.",
+  "cl": [
+   "A",
+   "E"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 256,
+  "n": "NHS England guidance on AI ambient scribing products (ambient voice technology)",
+  "j": "United Kingdom",
+  "r": "eu-uk",
+  "c": "AI in Healthcare",
+  "d": "ai",
+  "s": "In effect",
+  "intro": "2025-04-27",
+  "eff": "2026-04-02",
+  "pra": false,
+  "ind": [
+   "Healthcare"
+  ],
+  "sum": "Guidance on procuring and using AI scribes in health and care, supplemented on 2 April 2026 with a self-certified national supplier registry requiring DTAC and at least MHRA Class I registration; generative summarisation is likely to be a medical device.",
+  "src": "https://www.england.nhs.uk/long-read/guidance-on-the-use-of-ai-enabled-ambient-scribing-products-in-health-and-care-settings",
+  "auth": "NHS England",
+  "pen": "Not enforceable (guidance); breaches may engage UK GDPR, CQC regulation and information standards duties",
+  "obl": "Clinical Safety Officer, DCB0160 (and supplier DCB0129), DPIA, DSPT and Cyber Essentials; tell patients and stop if they object; clinician review of outputs; independent accuracy audits; contract liability clarified.",
+  "cl": [
+   "C",
+   "A",
+   "R"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 257,
+  "n": "Digital Technology Assessment Criteria (DTAC), refreshed 2026",
+  "j": "United Kingdom",
+  "r": "eu-uk",
+  "c": "AI in Healthcare",
+  "d": "cross",
+  "s": "In effect",
+  "intro": "2026-02-24",
+  "eff": "2026-04-06",
+  "pra": false,
+  "ind": [
+   "Healthcare"
+  ],
+  "sum": "NHS England's refreshed DTAC form (24 February 2026) is mandatory from 6 April 2026: about 25% fewer questions, no overlap with the DSPT, and scope aligned with NICE for software-based digital health technologies including AI decision support.",
+  "src": "https://transform.england.nhs.uk/key-tools-and-info/digital-technology-assessment-criteria-dtac",
+  "auth": "NHS England / DHSC",
+  "pen": "Not enforceable (guidance); a condition of NHS procurement",
+  "obl": "Commissioners and providers ensure digital health technologies meet DTAC on clinical safety, data protection, security, interoperability, usability and accessibility; a current form per product version.",
+  "cl": [
+   "A",
+   "R"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 258,
+  "n": "California SB 1120 (Physicians Make Decisions Act) — AI in utilisation review",
+  "j": "US — California",
+  "r": "us-state",
+  "c": "AI & Automated Decisions",
+  "d": "ai",
+  "s": "In effect",
+  "intro": "2024-09-28",
+  "eff": "2025-01-01",
+  "pra": false,
+  "ind": [
+   "Healthcare",
+   "Financial services"
+  ],
+  "sum": "In effect since 1 January 2025 for health plans, disability insurers and their vendors using AI in utilisation review; implementing guidance issued 5 May 2025.",
+  "src": "https://www.insurance.ca.gov/0250-insurers/0500-legal-info/0200-regulations/HealthGuidance/upload/SB-1120-1-Guidance-Use-of-Artificial-Intelligence-Algorithms-and-Other-Software-Tools-in-Utilization-Management.pdf",
+  "auth": "California DMHC; California Department of Insurance",
+  "pen": "Administrative penalties for wilful violations",
+  "obl": "AI determinations based on the individual's clinical circumstances; only licensed professionals may deny, delay or modify care on medical necessity; no discrimination; disclosure, auditability and periodic review.",
+  "cl": [
+   "R",
+   "C",
+   "A"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 259,
+  "n": "California AB 3030 — generative AI in patient communications",
+  "j": "US — California",
+  "r": "us-state",
+  "c": "AI in Healthcare",
+  "d": "ai",
+  "s": "In effect",
+  "intro": "2024-09-28",
+  "eff": "2025-01-01",
+  "pra": false,
+  "ind": [
+   "Healthcare"
+  ],
+  "sum": "Since 1 January 2025, health facilities, clinics and physician practices using generative AI for clinical patient communications must include a disclaimer and say how to reach a human; communications reviewed by a licensed provider are exempt.",
+  "src": "https://www.cdph.ca.gov/Programs/CHCQ/LCP/Pages/AFL-25-07.aspx",
+  "auth": "California Department of Public Health; Medical Board of California",
+  "pen": "CDPH enforcement for facilities; Medical Board discipline for physicians",
+  "obl": "Disclaimer at the start of written messages, throughout chat and video, and at the start and end of audio, with contact instructions for a human provider.",
+  "cl": [
+   "C"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 260,
+  "n": "Texas SB 1188 — AI diagnostic disclosure and EHR data localisation",
+  "j": "US — Texas",
+  "r": "us-state",
+  "c": "AI in Healthcare",
+  "d": "cross",
+  "s": "In effect",
+  "intro": "2025-06-20",
+  "eff": "2025-09-01",
+  "pra": false,
+  "ind": [
+   "Healthcare"
+  ],
+  "sum": "From 1 September 2025, practitioners may use AI diagnostically only within their licence, must review AI-created records and disclose AI use to patients; from 1 January 2026 electronic health records must be stored in the US, including cloud copies.",
+  "src": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01188F.htm",
+  "auth": "Texas Attorney General; Texas Medical Board",
+  "pen": "AG civil penalties up to $5,000–$250,000 per violation; licence discipline",
+  "obl": "Disclose AI diagnostic use; practitioner review of AI-generated records; onshore storage of EHR data including vendor copies.",
+  "cl": [
+   "C",
+   "L",
+   "R"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 261,
+  "n": "Washington E2SSB 5395 — AI in prior authorisation",
+  "j": "US — Washington",
+  "r": "us-state",
+  "c": "AI & Automated Decisions",
+  "d": "ai",
+  "s": "Enacted — phasing in",
+  "intro": "2026-06-11",
+  "eff": "2027-01-01",
+  "pra": false,
+  "ind": [
+   "Healthcare",
+   "Financial services"
+  ],
+  "sum": "In effect from 11 June 2026, with further sections from 1 January 2027: only licensed professionals may make medical-necessity denials and AI cannot be the sole basis; carriers report the share of AI-aided denials. One of several 2026 state laws on insurer AI (others include Alabama, Georgia, Iowa, Utah and Maryland).",
+  "src": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/5395-S2.E%20SBR%20FBR%2026.htm",
+  "auth": "Washington Office of the Insurance Commissioner",
+  "pen": "Insurance commissioner audit and enforcement; interest on improperly denied claims",
+  "obl": "Use individual clinical data; no discrimination; periodic review; audit access for the insurance commissioner; report AI-aided denials.",
+  "cl": [
+   "R",
+   "A",
+   "C"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 262,
+  "n": "EU Network Code on Cybersecurity for the electricity sector (Delegated Regulation (EU) 2024/1366)",
+  "j": "European Union",
+  "r": "eu-uk",
+  "c": "Cybersecurity & Breach",
+  "d": "cyber",
+  "s": "Enacted — phasing in",
+  "intro": "2024-06-13",
+  "eff": null,
+  "pra": false,
+  "ind": [
+   "Energy & utilities"
+  ],
+  "sum": "A sector-specific cybersecurity code for cross-border electricity flows, in force since 13 June 2024. Minimum, advanced and supply-chain controls are due to be proposed around January 2027 and approved around July 2027; competent authorities are expected to notify high- and critical-impact entities around September 2027, and supply-chain controls apply to new procurements from around January 2028.",
+  "src": "https://www.acer.europa.eu/electricity/cybersecurity-network-code",
+  "auth": "National competent authorities and regulators; ACER; ENTSO-E and EU DSO Entity",
+  "pen": "Set under national law by competent authorities and regulators",
+  "obl": "Designated high- or critical-impact electricity entities (TSOs, DSOs, generators, aggregators and others) must set up a cybersecurity management system within 24 months of notification, carry out entity-level risk assessments (first due around September 2028, then every three years), apply minimum or advanced and supply-chain controls, and take part in information sharing and crisis management.",
+  "cl": [
+   "A",
+   "R",
+   "L"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 263,
+  "n": "EU Critical Entities Resilience Directive (Directive (EU) 2022/2557)",
+  "j": "European Union",
+  "r": "eu-uk",
+  "c": "Critical Infrastructure Resilience",
+  "d": "cross",
+  "s": "Enacted — phasing in",
+  "intro": "2023-01-16",
+  "eff": null,
+  "pra": false,
+  "ind": [
+   "Energy & utilities"
+  ],
+  "sum": "Covers the physical and all-hazards resilience of critical entities, including energy and drinking water. Member States had to identify critical entities by 17 July 2026 and notify them within a month; resilience duties apply ten months after notification (around mid-2027). Implementation is uneven across Member States.",
+  "src": "https://eur-lex.europa.eu/eli/dir/2022/2557/oj",
+  "auth": "National competent authorities designated under the Directive",
+  "pen": "Set under national transposing law",
+  "obl": "Designated energy and water entities must carry out risk assessments, take technical, security and organisational resilience measures, keep a resilience plan, notify incidents (initial notice within 24 hours, detailed report within a month) and accept audits and inspections.",
+  "cl": [
+   "A",
+   "R",
+   "L"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 264,
+  "n": "EU data centre energy reporting (Delegated Regulation (EU) 2024/1364) and proposed data centre rating scheme",
+  "j": "European Union",
+  "r": "eu-uk",
+  "c": "Data Centres & Energy",
+  "d": "cross",
+  "s": "In effect",
+  "intro": "2024-06-06",
+  "eff": "2027-05-15",
+  "pra": false,
+  "ind": [
+   "Energy & utilities",
+   "Technology"
+  ],
+  "sum": "Operators of data centres with installed IT power of 500 kW or more report energy and sustainability indicators to the European database by 15 May each year. On 21 September 2026 the Commission proposed a common sustainability rating scheme covering energy and water use, grid contribution and demand flexibility, with first labels expected in 2027.",
+  "src": "https://eur-lex.europa.eu/eli/reg_del/2024/1364/oj/eng",
+  "auth": "European Commission (DG ENER); national energy authorities",
+  "pen": "Set by Member States under Energy Efficiency Directive transposition",
+  "obl": "Report the Annex I/II indicators (energy, water, waste heat, renewables) annually; prepare for rating-scheme disclosures on grid contribution and flexibility.",
+  "cl": [
+   "C",
+   "A"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 265,
+  "n": "UK NIS Regulations 2018 — downstream gas and electricity (Ofgem NIS Guidance v3.0)",
+  "j": "United Kingdom",
+  "r": "eu-uk",
+  "c": "Cybersecurity & Breach",
+  "d": "cyber",
+  "s": "In effect",
+  "intro": "2026-01-14",
+  "eff": null,
+  "pra": false,
+  "ind": [
+   "Energy & utilities"
+  ],
+  "sum": "Ofgem and DESNZ are joint competent authorities for downstream gas and electricity operators of essential services. Ofgem's NIS Guidance v3.0 (14 January 2026) requires self-assessment against the 39 Cyber Assessment Framework outcomes plus sector physical-security outcomes. The Government has chosen Cyber Essentials Plus as a new licence-based baseline; Ofgem will consult on it in 2027.",
+  "src": "https://www.ofgem.gov.uk/sites/default/files/2026-01/NIS_Guidance_for_Downstream_Gas_and_Electricity_Operators_of_Essential_Services_in_GB_v3.0.pdf",
+  "auth": "Ofgem and DESNZ",
+  "pen": "Information and enforcement notices and financial penalties under the NIS Regulations",
+  "obl": "Self-assessment and improvement report; annual report by end of July signed off by the responsible officer; notify incidents within 72 hours with 30-day updates; assurance reports within 8 weeks; prepare for a Cyber Essentials Plus baseline.",
+  "cl": [
+   "A",
+   "L",
+   "C"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 266,
+  "n": "UK NIS Regulations 2018 — drinking water operational technology (DWI regulation 18 notices)",
+  "j": "United Kingdom",
+  "r": "eu-uk",
+  "c": "Cybersecurity & Breach",
+  "d": "cyber",
+  "s": "In effect",
+  "intro": null,
+  "eff": null,
+  "pra": false,
+  "ind": [
+   "Energy & utilities"
+  ],
+  "sum": "The Drinking Water Inspectorate regulates the operational technology used in drinking water production in England and Wales. Companies serving 200,000 or more people submit annual CAF returns, and every company now has a regulation 18 notice covering residual cyber risk and its PR24 cyber improvement plan, tied by Ofwat to price control deliverables.",
+  "src": "https://www.dwi.gov.uk/what-we-do/annual-report/drinking-water-2025/drinking-water-2025-summary-of-the-chief-inspectors-report-for-drinking-water-in-wales/network-and-information-systems-nis/",
+  "auth": "Drinking Water Inspectorate; Ofwat",
+  "pen": "DWI enforcement under the NIS Regulations; possible Ofwat penalties for missed deliverables",
+  "obl": "Operational technology risk assessments; annual CAF returns; deliver the PR24 cyber improvement plan; support DWI audits.",
+  "cl": [
+   "A",
+   "L"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 267,
+  "n": "Ofgem guidance on ethical AI use in the energy sector and AI assurance consultation",
+  "j": "United Kingdom",
+  "r": "eu-uk",
+  "c": "AI in Energy",
+  "d": "ai",
+  "s": "In effect",
+  "intro": "2025-05-20",
+  "eff": null,
+  "pra": false,
+  "ind": [
+   "Energy & utilities"
+  ],
+  "sum": "Good-practice guidance published May 2025 and updated 13 May 2026 with explainability and transparency practice and sections on consumer interaction, forecasting, grid management and data privacy. On 18 November 2026 Ofgem opened a consultation on voluntary outcomes-based AI assurance guidance, closing 15 January 2027, with final guidance planned for March 2027. No new licence conditions.",
+  "src": "https://www.ofgem.gov.uk/guidance/ethical-ai-use-energy-sector",
+  "auth": "Ofgem",
+  "pen": "Not enforceable (guidance)",
+  "obl": "Licensees are encouraged to adopt AI governance and accountability, risk assessment, staff competence and proportionate explainability, and in future to show assurance against outcomes (safe, reliable, fair, accountable, transparent, sustainable). Existing licence and consumer duties apply to AI use.",
+  "cl": [
+   "E",
+   "A",
+   "C"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 268,
+  "n": "UK large load controllers — Tier 1 CAF profile (consultation)",
+  "j": "United Kingdom",
+  "r": "eu-uk",
+  "c": "Cybersecurity & Breach",
+  "d": "cyber",
+  "s": "Proposed",
+  "intro": "2026-06-23",
+  "eff": null,
+  "pra": false,
+  "ind": [
+   "Energy & utilities"
+  ],
+  "sum": "DESNZ consulted (23 June to 1 September 2026) on a Tier 1 Cyber Assessment Framework profile for organisations controlling 300 MW or more of load through smart appliances (EV chargers, heat pumps, batteries, virtual power plants). Depends on the Cyber Security and Resilience Bill making load control an essential service; the regime would start around 2028, with compliance expected by the end of 2029.",
+  "src": "https://www.gov.uk/government/consultations/large-load-controllers-tier-1-cyber-assessment-framework-and-associated-guidance",
+  "auth": "DESNZ and Ofgem",
+  "pen": "NIS enforcement by Ofgem once in force; non-binding until then",
+  "obl": "Annual risk assessments, self-assessment against the profile and remediation plans to Ofgem, with formal assurance from 2030.",
+  "cl": [
+   "A",
+   "R"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 269,
+  "n": "UK grid connection reforms for strategic demand and data centres (DESNZ response; Ofgem commitment fee)",
+  "j": "United Kingdom",
+  "r": "eu-uk",
+  "c": "Data Centres & Energy",
+  "d": "cross",
+  "s": "Proposed",
+  "intro": null,
+  "eff": null,
+  "pra": false,
+  "ind": [
+   "Energy & utilities",
+   "Technology"
+  ],
+  "sum": "The Government's autumn 2026 response gives government-sponsored strategic projects, possibly including AI Growth Zones, connection priority and aligns post-2030 data centre connections to regional targets, using powers in the Planning and Infrastructure Act 2025. Ofgem consulted (July–September 2026) on a secured commitment fee for data centre projects of 40 MW or more and on queue milestones.",
+  "src": "https://www.gov.uk/government/consultations/accelerating-electricity-network-connections-for-strategic-demand",
+  "auth": "DESNZ; Ofgem; NESO",
+  "pen": "Loss of fee and queue position; Ofgem licence enforcement",
+  "obl": "NESO and network companies reallocate and reserve capacity for prioritised projects; data centre developers post the commitment fee and meet readiness milestones or lose their queue position.",
+  "cl": [
+   "R",
+   "C"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 270,
+  "n": "NERC CIP-015-1 Internal Network Security Monitoring (FERC final rule RM24-7)",
+  "j": "US Federal",
+  "r": "us-federal",
+  "c": "Cybersecurity & Breach",
+  "d": "cyber",
+  "s": "Enacted — phasing in",
+  "intro": "2025-09-02",
+  "eff": "2028-10-01",
+  "pra": false,
+  "ind": [
+   "Energy & utilities"
+  ],
+  "sum": "Approved by FERC final rule effective 2 September 2025. Applies from 1 October 2028 to high-impact control centres and about two years later to medium-impact systems with external routable connectivity. FERC also directed NERC to extend monitoring to access-control systems outside the electronic security perimeter.",
+  "src": "https://www.govinfo.gov/content/pkg/FR-2025-07-02/html/2025-12309.htm",
+  "auth": "FERC; NERC and Regional Entities",
+  "pen": "Civil penalties under Federal Power Act s.215",
+  "obl": "Monitor, detect and evaluate anomalous network activity inside electronic security perimeters; retain and protect the data.",
+  "cl": [
+   "A",
+   "R",
+   "L"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 271,
+  "n": "NERC CIP-003-9 and CIP-003-11 — low-impact cyber controls (FERC Order No. 918)",
+  "j": "US Federal",
+  "r": "us-federal",
+  "c": "Cybersecurity & Breach",
+  "d": "cyber",
+  "s": "In effect",
+  "intro": "2026-04-01",
+  "eff": "2026-04-01",
+  "pra": false,
+  "ind": [
+   "Energy & utilities"
+  ],
+  "sum": "CIP-003-9 took effect on 1 April 2026, adding vendor remote access controls for low-impact systems. Order No. 918 (effective 26 May 2026) approved CIP-003-11, adding remote user authentication, protection of credentials in transit and malicious-traffic detection, phased in under NERC's implementation plan.",
+  "src": "https://www.govinfo.gov/content/pkg/FR-2026-03-24/html/2026-05711.htm",
+  "auth": "FERC; NERC and Regional Entities",
+  "pen": "Civil penalties under Federal Power Act s.215",
+  "obl": "Identify, disable and monitor vendor remote access; restrict inbound and outbound access; prepare for authentication, credential encryption and detection duties.",
+  "cl": [
+   "R",
+   "A",
+   "L"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 272,
+  "n": "FERC supply chain risk management (Order No. 912) and CIP virtualisation standards (Order No. 919)",
+  "j": "US Federal",
+  "r": "us-federal",
+  "c": "Cybersecurity & Breach",
+  "d": "cyber",
+  "s": "Enacted — phasing in",
+  "intro": "2025-11-24",
+  "eff": "2028-07-01",
+  "pra": false,
+  "ind": [
+   "Energy & utilities"
+  ],
+  "sum": "Order No. 912 directs NERC to tighten supply chain standards (CIP-005, CIP-010, CIP-013): time limits between vendor risk assessment and deployment, periodic reassessment, and Protected Cyber Assets in scope. Order No. 919 (effective 26 May 2026) approved 11 virtualisation-ready CIP standards including CIP-013-3, applying from around 1 July 2028.",
+  "src": "https://www.govinfo.gov/content/pkg/FR-2025-09-23/pdf/2025-18394.pdf",
+  "auth": "FERC; NERC",
+  "pen": "Civil penalties under Federal Power Act s.215",
+  "obl": "Update supply chain risk plans for time-bound and periodic vendor reassessment; prepare CIP programmes for virtualised environments.",
+  "cl": [
+   "A",
+   "R",
+   "L"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 273,
+  "n": "FERC large-load and co-location orders (PJM co-location; RTO show-cause orders; large-load ANOPR)",
+  "j": "US Federal",
+  "r": "us-federal",
+  "c": "Data Centres & Energy",
+  "d": "cross",
+  "s": "Enacted — phasing in",
+  "intro": "2025-12-18",
+  "eff": null,
+  "pra": false,
+  "ind": [
+   "Energy & utilities",
+   "Technology"
+  ],
+  "sum": "FERC found PJM's tariff unjust and unreasonable for co-located load (18 December 2025) and on 18 June 2026 ordered PJM, MISO, SPP, CAISO, ISO-NE and NYISO to justify their tariffs or adopt large-load reforms: standard studies, protection against cost shifting, co-location and behind-the-meter rules, and flexible-load transmission services. The DOE-initiated large-load interconnection rulemaking remains open.",
+  "src": "https://ferc.gov/news-events/news/ferc-launches-aggressive-targeted-action-speed-large-load-integration-across",
+  "auth": "FERC",
+  "pen": "FERC compliance orders under Federal Power Act s.206",
+  "obl": "RTOs and transmission owners file tariff revisions for large-load interconnection, cost allocation and co-location; generators hosting data centres choose new transmission service options.",
+  "cl": [
+   "R",
+   "C"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 274,
+  "n": "TSA Security Directive Pipeline-2021-02 series and proposed surface cyber risk management rule",
+  "j": "US Federal",
+  "r": "us-federal",
+  "c": "Cybersecurity & Breach",
+  "d": "cyber",
+  "s": "In effect",
+  "intro": null,
+  "eff": null,
+  "pra": false,
+  "ind": [
+   "Energy & utilities",
+   "Transport"
+  ],
+  "sum": "Mandatory cybersecurity requirements for TSA-designated critical hazardous liquid and natural gas pipelines, still in force (information collection renewed January 2026). The rule that would codify them, 'Enhancing Surface Cyber Risk Management', is still at proposed-rule stage (November 2024).",
+  "src": "https://public-inspection.federalregister.gov/2025-24198.pdf",
+  "auth": "Transportation Security Administration",
+  "pen": "TSA enforcement including civil penalties",
+  "obl": "Approved cybersecurity implementation plan (IT/OT segmentation, access control, monitoring, patching); tested incident response plan; assessment programme and reporting to TSA.",
+  "cl": [
+   "R",
+   "A",
+   "L"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 275,
+  "n": "America's Water Infrastructure Act s.2013 (SDWA s.1433) — risk and resilience assessments",
+  "j": "US Federal",
+  "r": "us-federal",
+  "c": "Critical Infrastructure Resilience",
+  "d": "cyber",
+  "s": "In effect",
+  "intro": null,
+  "eff": "2026-12-31",
+  "pra": false,
+  "ind": [
+   "Energy & utilities"
+  ],
+  "sum": "Community water systems serving more than 3,300 people must assess risks, including to electronic and automated systems, and certify to EPA every five years, followed by an emergency response plan. The smallest systems in scope must certify by 31 December 2026. There is still no federal water operational-technology cyber standard; bills remain pending.",
+  "src": "https://www.epa.gov/waterresilience/americas-water-infrastructure-act-risk-assessments-and-emergency-response-plans",
+  "auth": "US Environmental Protection Agency",
+  "pen": "EPA enforcement under the Safe Drinking Water Act",
+  "obl": "Certify a risk and resilience assessment covering cyber and operational technology, then an emergency response plan within six months; review both every five years.",
+  "cl": [
+   "A",
+   "L"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 276,
+  "n": "Texas SB 6 (2025) — large-load interconnection, curtailment and co-location",
+  "j": "US — Texas",
+  "r": "us-state",
+  "c": "Data Centres & Energy",
+  "d": "cross",
+  "s": "Enacted — phasing in",
+  "intro": "2025-06-20",
+  "eff": null,
+  "pra": false,
+  "ind": [
+   "Energy & utilities",
+   "Technology"
+  ],
+  "sum": "In effect since 20 June 2025: PUCT rules for interconnecting large loads in ERCOT, ERCOT procurement of demand reductions from loads of 75 MW or more, curtailment protocols during load shed, and review of co-location deals with existing generators. PUCT adopted its co-location rule in April 2026; interconnection standards are still in progress.",
+  "src": "https://capitol.texas.gov/billlookup/BillSummary.aspx?Bill=SB6&LegSess=89R",
+  "auth": "Public Utility Commission of Texas; ERCOT",
+  "pen": "PUCT administrative penalties",
+  "obl": "Utilities keep curtailment protocols; generators notify ERCOT of co-located large loads and keep capacity available in emergencies; utilities apply new interconnection standards as they are finalised.",
+  "cl": [
+   "R",
    "C"
   ],
   "lv": "2026-12-28"
