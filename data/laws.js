@@ -11,8 +11,7 @@ window.LAWS_DATA = [
   "eff": "2026-05-19",
   "pra": false,
   "ind": [
-   "Social media",
-   "Consumer tech"
+   "Technology"
   ],
   "sum": "Criminalizes non-consensual intimate imagery (incl. AI deepfakes); covered platforms had until May 19, 2026 to stand up a 48-hour notice-and-removal process. FTC enforcement.",
   "src": "https://www.congress.gov/bill/119th-congress/senate-bill/146",
@@ -105,8 +104,10 @@ window.LAWS_DATA = [
   "eff": "2026-06-02",
   "pra": false,
   "ind": [
-   "Frontier AI developers",
-   "Critical infrastructure"
+   "Energy & utilities",
+   "Telecoms",
+   "Transport",
+   "Technology"
   ],
   "sum": "Voluntary framework for pre-release government review of advanced AI models, with implications for critical-infrastructure operators.",
   "src": "https://www.whitehouse.gov/presidential-actions",
@@ -130,9 +131,7 @@ window.LAWS_DATA = [
   "eff": null,
   "pra": false,
   "ind": [
-   "Social media",
-   "App stores",
-   "Consumer tech"
+   "Technology"
   ],
   "sum": "Kids Internet and Digital Safety Act passed the House June 29, 2026 — folds in KOSA duty-of-care, COPPA 2.0 (minors under 17), data-broker registration, and AI-chatbot safety provisions. Awaiting Senate. Oct 2026: stalled against the Senate's KOSA, chiefly over the duty of care; sponsors are looking to the lame-duck session — both bills die if not enacted before the 119th Congress ends on Jan 3, 2027.",
   "src": "https://www.biometricupdate.com/202610/kosa-stalls-in-senate-as-age-assurance-moves-into-online-safety-debate",
@@ -157,8 +156,7 @@ window.LAWS_DATA = [
   "eff": null,
   "pra": false,
   "ind": [
-   "Social media",
-   "Consumer tech"
+   "Technology"
   ],
   "sum": "Duty of care + safeguards for minors on covered platforms; Senate bill stalled in committee despite bipartisan support; House version moved inside the KIDS Act. Cleared Senate Commerce Aug 5, 2026 but no floor vote; lame-duck prospects reported fading (Nov 17–18, 2026), with senators eyeing the FY27 NDAA as a vehicle for related Hawley–Durbin child-safety liability provisions. Democrats take both chambers in January 2027.",
   "src": "https://rollcall.com/2026/11/17/senators-still-see-ndaa-as-chance-for-online-safety-legislation",
@@ -183,8 +181,8 @@ window.LAWS_DATA = [
   "eff": null,
   "pra": false,
   "ind": [
-   "Social media",
-   "Adtech",
+   "Retail & consumer",
+   "Technology",
    "Education"
   ],
   "sum": "Extends COPPA-style protections to minors under 17; bans targeted ads to minors. Passed Senate unanimously Mar 5, 2026; stalled in House (version folded into KIDS Act).",
@@ -209,9 +207,9 @@ window.LAWS_DATA = [
   "eff": "2026-04-22",
   "pra": false,
   "ind": [
-   "Adtech",
-   "Education",
-   "Consumer tech"
+   "Retail & consumer",
+   "Technology",
+   "Education"
   ],
   "sum": "Most significant COPPA Rule update in years: separate consent for third-party disclosures, data-retention limits, expanded PI definition. Full compliance was required by Apr 22, 2026.",
   "src": "https://www.ftc.gov/business-guidance/privacy-security/childrens-privacy",
@@ -235,8 +233,8 @@ window.LAWS_DATA = [
   "eff": "2000-04-21",
   "pra": false,
   "ind": [
-   "Consumer tech",
-   "Adtech",
+   "Retail & consumer",
+   "Technology",
    "Education"
   ],
   "sum": "Baseline federal children's privacy statute: verifiable parental consent for collection of personal information from children under 13.",
@@ -331,7 +329,7 @@ window.LAWS_DATA = [
   "eff": null,
   "pra": true,
   "ind": [
-   "Social media"
+   "Technology"
   ],
   "sum": "Federal civil cause of action for victims of sexually explicit deepfakes; has passed the Senate but awaits House action.",
   "src": "https://www.congress.gov",
@@ -378,7 +376,7 @@ window.LAWS_DATA = [
   "eff": null,
   "pra": false,
   "ind": [
-   "Consumer tech"
+   "Technology"
   ],
   "sum": "Would require age verification for AI companion chatbots, disclosure of non-human status, and safeguards against harmful outputs to minors.",
   "src": "https://www.congress.gov",
@@ -402,7 +400,9 @@ window.LAWS_DATA = [
   "eff": null,
   "pra": false,
   "ind": [
-   "Critical infrastructure"
+   "Energy & utilities",
+   "Telecoms",
+   "Transport"
   ],
   "sum": "72-hour incident / 24-hour ransom-payment reporting to CISA; final implementing rule delayed — compliance obligations land with the final rule (expected 2026).",
   "src": "https://www.cisa.gov/circia",
@@ -425,7 +425,7 @@ window.LAWS_DATA = [
   "eff": "2023-12-18",
   "pra": false,
   "ind": [
-   "Public companies",
+   "All sectors",
    "Financial services"
   ],
   "sum": "Material cyber incident disclosure on Form 8-K within 4 business days plus annual risk-management disclosure.",
@@ -473,8 +473,8 @@ window.LAWS_DATA = [
   "eff": "2025-04-08",
   "pra": false,
   "ind": [
-   "Data brokers",
-   "All sectors"
+   "All sectors",
+   "Technology"
   ],
   "sum": "Restricts transfers of bulk US sensitive personal data to countries of concern (China, Russia, et al.); full enforcement since July 2025.",
   "src": "https://www.justice.gov",
@@ -498,7 +498,7 @@ window.LAWS_DATA = [
   "eff": "2024-06-23",
   "pra": false,
   "ind": [
-   "Data brokers"
+   "Technology"
   ],
   "sum": "Prohibits data brokers from selling Americans' sensitive data to foreign adversaries; FTC enforcement.",
   "src": "https://www.congress.gov",
@@ -568,7 +568,7 @@ window.LAWS_DATA = [
   "eff": "2024-05-07",
   "pra": false,
   "ind": [
-   "Social media"
+   "Technology"
   ],
   "sum": "Expands platform CSAM-reporting duties to NCMEC's CyberTipline, incl. trafficking and enticement, with longer evidence retention.",
   "src": "https://www.congress.gov",
@@ -592,10 +592,10 @@ window.LAWS_DATA = [
   "eff": "2027-01-01",
   "pra": false,
   "ind": [
-   "Employment",
    "Financial services",
    "Healthcare",
-   "Housing"
+   "Employment & HR",
+   "Real estate & housing"
   ],
   "sum": "Colorado's algorithmic-discrimination law was repealed and re-enacted in narrower, transparency-led form by SB 26-189 (2026), effective Jan 1, 2027. On Nov 19, 2026 the Attorney General adopted the implementing ADMT and Chatbot Safety Act rules (final 20 days after publication). Enforcement remains stayed in xAI v. Weiser until 14 days after a ruling on xAI's preliminary-injunction motion, due within 28 days of final adoption (c. mid-Dec 2026).",
   "src": "https://coag.gov/ai/",
@@ -621,8 +621,8 @@ window.LAWS_DATA = [
   "eff": "2026-01-01",
   "pra": false,
   "ind": [
-   "Government",
-   "All sectors"
+   "All sectors",
+   "Public sector"
   ],
   "sum": "Texas Responsible AI Governance Act: bans manipulative/discriminatory AI and deepfake CSAM, sets government-AI rules, creates a regulatory sandbox. AG enforcement.",
   "src": "https://capitol.texas.gov",
@@ -648,7 +648,7 @@ window.LAWS_DATA = [
   "eff": "2026-01-01",
   "pra": false,
   "ind": [
-   "Frontier AI developers"
+   "Technology"
   ],
   "sum": "Frontier developers must publish safety frameworks, report critical incidents to OES, and get whistleblower protections.",
   "src": "https://leginfo.legislature.ca.gov",
@@ -673,8 +673,7 @@ window.LAWS_DATA = [
   "eff": "2026-01-01",
   "pra": false,
   "ind": [
-   "Frontier AI developers",
-   "Consumer tech"
+   "Technology"
   ],
   "sum": "GenAI developers must publicly post high-level documentation of datasets used to train systems made available to Californians. Nov 18, 2026: Ninth Circuit panel (Rawlinson, Smith, Forrest) heard xAI's appeal from the March 2026 denial of a preliminary injunction against AB 2013; decision pending. See Docket Watch.",
   "src": "https://reclaimthenet.org/ninth-circuit-weighs-xai-challenge-to-california-ai-disclosure-law",
@@ -698,8 +697,7 @@ window.LAWS_DATA = [
   "eff": "2026-08-02",
   "pra": false,
   "ind": [
-   "Frontier AI developers",
-   "Consumer tech"
+   "Technology"
   ],
   "sum": "Large GenAI providers (>1M monthly users) must offer free AI-detection tools plus manifest and latent content disclosures; operative date aligned to the EU AI Act's Aug 2, 2026 milestone.",
   "src": "https://leginfo.legislature.ca.gov",
@@ -722,7 +720,7 @@ window.LAWS_DATA = [
   "eff": "2026-01-01",
   "pra": true,
   "ind": [
-   "Consumer tech"
+   "Technology"
   ],
   "sum": "Safety guardrails for companion chatbots: disclosure of AI status, crisis-protocols for self-harm content, minor protections; includes a private right of action.",
   "src": "https://leginfo.legislature.ca.gov",
@@ -747,8 +745,7 @@ window.LAWS_DATA = [
   "eff": null,
   "pra": false,
   "ind": [
-   "Social media",
-   "Consumer tech"
+   "Technology"
   ],
   "sum": "DPIA and default-privacy duties for services likely accessed by minors; enforcement blocked on First Amendment grounds (NetChoice litigation).",
   "src": "https://leginfo.legislature.ca.gov",
@@ -773,7 +770,7 @@ window.LAWS_DATA = [
   "eff": "2027-01-01",
   "pra": false,
   "ind": [
-   "Social media"
+   "Technology"
   ],
   "sum": "Restricts addictive feeds and night-time notifications to minors without parental consent; age-assurance regulations due 2026 with full application Jan 1, 2027; partially in litigation.",
   "src": "https://leginfo.legislature.ca.gov",
@@ -797,8 +794,8 @@ window.LAWS_DATA = [
   "eff": "2026-08-01",
   "pra": false,
   "ind": [
-   "Data brokers",
-   "Adtech"
+   "Retail & consumer",
+   "Technology"
   ],
   "sum": "One-stop deletion mechanism (DROP): data brokers must process consumer deletion requests from Aug 1, 2026 and honor them every 45 days.",
   "src": "https://cppa.ca.gov",
@@ -846,8 +843,7 @@ window.LAWS_DATA = [
   "eff": "2027-01-01",
   "pra": false,
   "ind": [
-   "App stores",
-   "Consumer tech"
+   "Technology"
   ],
   "sum": "OS and app-store providers must collect user age at setup and transmit age-bracket signals to developers.",
   "src": "https://leginfo.legislature.ca.gov",
@@ -871,7 +867,7 @@ window.LAWS_DATA = [
   "eff": "2027-01-01",
   "pra": false,
   "ind": [
-   "Frontier AI developers"
+   "Technology"
   ],
   "sum": "Frontier-model safety law: safety protocols, incident reporting, and oversight via a new DFS office; signed Dec 19, 2025, finalized by chapter amendment Mar 27, 2026; effective Jan 1, 2027. Nov 17, 2026: NY AG James created the AI Safety Standards Enforcement (ASSET) unit to enforce the RAISE Act and the state's AI-chatbot laws.",
   "src": "https://ag.ny.gov/press-release/2026/attorney-general-james-announces-creation-ai-safety-standards-enforcement-and",
@@ -897,7 +893,7 @@ window.LAWS_DATA = [
   "eff": "2025-11-05",
   "pra": false,
   "ind": [
-   "Consumer tech"
+   "Technology"
   ],
   "sum": "AI companions must detect and respond to suicidal-ideation expressions and disclose non-human status at regular intervals.",
   "src": "https://www.nysenate.gov",
@@ -921,7 +917,7 @@ window.LAWS_DATA = [
   "eff": null,
   "pra": false,
   "ind": [
-   "Social media"
+   "Technology"
   ],
   "sum": "Restricts addictive feeds and overnight notifications for minors absent parental consent; takes effect 180 days after the AG finalises rules (NPRM Sep 2025, comment closed Dec 1 2025; OAG has up to one year to finalise).",
   "src": "https://ag.ny.gov",
@@ -945,8 +941,8 @@ window.LAWS_DATA = [
   "eff": "2025-06-20",
   "pra": false,
   "ind": [
-   "Consumer tech",
-   "Adtech"
+   "Retail & consumer",
+   "Technology"
   ],
   "sum": "Bans collection/sale of minors' (under 18) personal data without informed consent for services primarily directed at minors.",
   "src": "https://ag.ny.gov",
@@ -1017,7 +1013,7 @@ window.LAWS_DATA = [
   "eff": "2023-07-05",
   "pra": false,
   "ind": [
-   "Employment"
+   "Employment & HR"
   ],
   "sum": "Bias audits + candidate notice for automated employment decision tools used in NYC hiring/promotion.",
   "src": "https://www.nyc.gov",
@@ -1041,10 +1037,8 @@ window.LAWS_DATA = [
   "eff": "2026-10-01",
   "pra": false,
   "ind": [
-   "Frontier AI developers",
-   "Employment",
-   "Social media",
-   "Consumer tech"
+   "Technology",
+   "Employment & HR"
   ],
   "sum": "Signed May 27, 2026: frontier-model duties, AI-companion rules, automated employment decision requirements, content provenance; provisions phase in Oct 1, 2026 – Jan 1, 2028. Enacted as Public Act 26-15; core provisions took effect Oct 1, 2026 — AI subscriptions may not auto-renew without written notice and proof of consent (CUTPA), and frontier-developer employees gain whistleblower protection (large developers must run anonymous reporting channels by Jan 1, 2027). The CART Act's companion-chatbot duties (crisis detection and referral, no claiming to be human, minors' access limits) apply from Jan 1, 2027.",
   "src": "https://www.cga.ct.gov/2026/act/Pa/pdf/2026PA-00015-R00SB-00005-PA.PDF",
@@ -1070,7 +1064,7 @@ window.LAWS_DATA = [
   "eff": "2026-01-01",
   "pra": true,
   "ind": [
-   "Employment"
+   "Employment & HR"
   ],
   "sum": "IHRA amendment: civil-rights violation to use AI that discriminates in employment decisions; notice required when AI is used. Enforced via IDHR/IHRC process.",
   "src": "https://www.ilga.gov",
@@ -1166,8 +1160,8 @@ window.LAWS_DATA = [
   "eff": "2024-05-01",
   "pra": false,
   "ind": [
-   "Consumer tech",
-   "Regulated professions"
+   "Technology",
+   "Legal & professional services"
   ],
   "sum": "GenAI disclosure duties (on request, and proactive for regulated professions); created the Office of AI Policy and learning lab.",
   "src": "https://le.utah.gov",
@@ -1192,7 +1186,7 @@ window.LAWS_DATA = [
   "pra": false,
   "ind": [
    "Healthcare",
-   "Consumer tech"
+   "Technology"
   ],
   "sum": "Disclosure, ad restrictions, and data protections for mental-health chatbots offered to Utah users.",
   "src": "https://le.utah.gov",
@@ -1263,8 +1257,8 @@ window.LAWS_DATA = [
   "eff": "2008-10-03",
   "pra": true,
   "ind": [
-   "Employment",
-   "Consumer tech"
+   "Technology",
+   "Employment & HR"
   ],
   "sum": "Strictest US biometric law: informed written consent before collection; $1,000–$5,000 per-violation private right of action (damages softened by 2024 amendment).",
   "src": "https://www.ilga.gov",
@@ -1287,8 +1281,8 @@ window.LAWS_DATA = [
   "eff": "2009-09-01",
   "pra": false,
   "ind": [
-   "Consumer tech",
-   "Employment"
+   "Technology",
+   "Employment & HR"
   ],
   "sum": "Consent before capturing biometric identifiers; AG enforcement — basis of Texas's record settlements with Meta and Google.",
   "src": "https://capitol.texas.gov",
@@ -1312,8 +1306,8 @@ window.LAWS_DATA = [
   "pra": true,
   "ind": [
    "Healthcare",
-   "Adtech",
-   "Consumer tech"
+   "Retail & consumer",
+   "Technology"
   ],
   "sum": "Broad consumer-health-data law with consent requirements, geofencing ban near health facilities, and a full private right of action.",
   "src": "https://app.leg.wa.gov",
@@ -1794,7 +1788,7 @@ window.LAWS_DATA = [
   "eff": "2024-07-01",
   "pra": false,
   "ind": [
-   "Consumer tech"
+   "Technology"
   ],
   "sum": "Applies mainly to $1B+ revenue tech companies; includes government-moderation and smart-device provisions.",
   "src": "https://www.flsenate.gov",
@@ -1818,8 +1812,7 @@ window.LAWS_DATA = [
   "eff": "2026-05-07",
   "pra": true,
   "ind": [
-   "App stores",
-   "Consumer tech"
+   "Technology"
   ],
   "sum": "App stores must verify age and obtain parental consent for minors' downloads/purchases; private right of action for harmed minors' parents.",
   "src": "https://le.utah.gov",
@@ -1843,8 +1836,7 @@ window.LAWS_DATA = [
   "eff": null,
   "pra": true,
   "ind": [
-   "App stores",
-   "Consumer tech"
+   "Technology"
   ],
   "sum": "Was set for Jan 1, 2026 but preliminarily enjoined Dec 23, 2025 (First Amendment challenge); could snap back on appeal.",
   "src": "https://capitol.texas.gov",
@@ -1868,8 +1860,7 @@ window.LAWS_DATA = [
   "eff": "2026-07-01",
   "pra": true,
   "ind": [
-   "App stores",
-   "Consumer tech"
+   "Technology"
   ],
   "sum": "Third state app-store age-verification law; effective Jul 1, 2026 with parental-consent requirements for minor accounts.",
   "src": "https://legis.la.gov",
@@ -1893,7 +1884,7 @@ window.LAWS_DATA = [
   "eff": "2024-09-01",
   "pra": false,
   "ind": [
-   "Social media"
+   "Technology"
   ],
   "sum": "Duties for digital services toward known minors: parental tools, targeted-ad limits, harmful-content filtering (monitoring provisions partially enjoined).",
   "src": "https://capitol.texas.gov",
@@ -1917,7 +1908,7 @@ window.LAWS_DATA = [
   "eff": "2023-09-01",
   "pra": false,
   "ind": [
-   "Adult content"
+   "Technology"
   ],
   "sum": "Upheld by the Supreme Court (FSC v. Paxton, June 2025) — green-lighting the ~20-state adult-content age-verification wave.",
   "src": "https://capitol.texas.gov",
@@ -1941,7 +1932,7 @@ window.LAWS_DATA = [
   "eff": null,
   "pra": true,
   "ind": [
-   "Social media"
+   "Technology"
   ],
   "sum": "Bans social-media accounts for under-14s and requires parental consent for 14–15s; preliminarily enjoined in NetChoice litigation, appeal pending. Oct 14, 2026: the Eleventh Circuit reversed the preliminary injunction, finding HB 3 content-neutral and likely to survive intermediate scrutiny; enforceable against platforms with addictive features.",
   "src": "https://www.jurist.org/news/2026/10/federal-appeals-court-finds-florida-social-media-ban-for-minors-likely-constitutional/",
@@ -1966,7 +1957,7 @@ window.LAWS_DATA = [
   "eff": null,
   "pra": false,
   "ind": [
-   "Social media"
+   "Technology"
   ],
   "sum": "Permanently enjoined as unconstitutional (Mar 2025); Arkansas has since pivoted to platform-design and PRA-based bills.",
   "src": "https://www.arkleg.state.ar.us",
@@ -1989,7 +1980,7 @@ window.LAWS_DATA = [
   "eff": "2025-08-21",
   "pra": false,
   "ind": [
-   "Social media"
+   "Technology"
   ],
   "sum": "Age-verification and parental-consent law allowed to take effect after SCOTUS declined emergency relief (Aug 2025); merits litigation continues.",
   "src": "https://www.legislature.ms.gov",
@@ -2013,7 +2004,7 @@ window.LAWS_DATA = [
   "eff": "2024-10-01",
   "pra": false,
   "ind": [
-   "Social media"
+   "Technology"
   ],
   "sum": "Rewrite of Utah's original 2023 law after injunction: age assurance, default privacy settings, and curfew-adjacent features for minors.",
   "src": "https://le.utah.gov",
@@ -2037,7 +2028,7 @@ window.LAWS_DATA = [
   "eff": "2026-01-01",
   "pra": false,
   "ind": [
-   "Social media"
+   "Technology"
   ],
   "sum": "Default one-hour daily limit per app for under-16s absent verified parental consent, using commercially reasonable age assurance.",
   "src": "https://lis.virginia.gov",
@@ -2060,7 +2051,7 @@ window.LAWS_DATA = [
   "eff": "2025-07-01",
   "pra": false,
   "ind": [
-   "Social media",
+   "Technology",
    "Education"
   ],
   "sum": "Parental consent for minor accounts plus school internet-safety requirements; enforcement contested in court. Oct 15, 2026: the Eleventh Circuit vacated the preliminary injunction (NetChoice v. Carr) — NetChoice had not carried its burden for a facial challenge; the law can now be enforced while the case continues.",
@@ -2085,8 +2076,7 @@ window.LAWS_DATA = [
   "eff": "2026-01-01",
   "pra": false,
   "ind": [
-   "Social media",
-   "Consumer tech"
+   "Technology"
   ],
   "sum": "AADC-style design duties for online services likely accessed by minors; facing First Amendment challenge.",
   "src": "https://nebraskalegislature.gov",
@@ -2111,8 +2101,8 @@ window.LAWS_DATA = [
   "eff": "2020-01-01",
   "pra": false,
   "ind": [
-   "Manufacturers",
-   "Consumer tech"
+   "Manufacturing",
+   "Technology"
   ],
   "sum": "First US IoT security law: reasonable security features and no default passwords for connected devices.",
   "src": "https://leginfo.legislature.ca.gov",
@@ -2136,7 +2126,7 @@ window.LAWS_DATA = [
   "pra": false,
   "ind": [
    "All sectors",
-   "Frontier AI developers"
+   "Technology"
   ],
   "sum": "World's first comprehensive AI law. Prohibitions + AI literacy since Feb 2025; GPAI duties since Aug 2025; Aug 2, 2026 brings governance/penalty milestones — but Annex III high-risk obligations were deferred to Dec 2, 2027 by the Digital Omnibus. Autumn 2026 implementation: first harmonised standard EN 18286:2026 (QMS) cited in the OJ (Implementing Decision (EU) 2026/2274, Oct 14); AI regulatory sandboxes Implementing Regulation (EU) 2026/2487 applies from Dec 1, 2026; draft Article 27 FRIA template published Nov 16 (feedback to Jan 15, 2027); Article 50 watermarking grace period for pre-Aug 2026 systems ends Dec 2, 2026.",
   "src": "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act",
@@ -2163,17 +2153,20 @@ window.LAWS_DATA = [
   "eff": "2026-07-15",
   "pra": false,
   "ind": [
-   "All sectors"
+   "All sectors",
+   "Financial services",
+   "Public sector"
   ],
-  "sum": "Final Council approval Jun 29, 2026 (Parliament Jun 16): defers Annex III high-risk obligations to Dec 2, 2027 and Annex I to Aug 2, 2028, with targeted simplification and new prohibitions.",
-  "src": "https://eur-lex.europa.eu",
+  "sum": "Final Council approval Jun 29, 2026 (Parliament Jun 16): defers Annex III high-risk obligations to Dec 2, 2027 and Annex I to Aug 2, 2028, with targeted simplification and new prohibitions. Regulation (EU) 2026/1744 was published in the Official Journal on 24 July 2026 and entered into force three days later. Annex III high-risk obligations, which include creditworthiness assessment and life/health insurance risk assessment and pricing, now apply from 2 December 2027, and Annex I systems from 2 August 2028. The Article 4 AI-literacy duty is softened to taking measures to support literacy. Two prohibitions added by the Omnibus (non-consensual intimate deepfakes and CSAM) apply from 2 December 2026.",
+  "src": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng/xhtml",
   "auth": "EU AI Office / national authorities",
   "pen": "Per amended AI Act",
   "obl": "Deferred high-risk timelines; simplified documentation; targeted new prohibitions",
   "cl": [
    "L",
    "E"
-  ]
+  ],
+  "lv": "2026-12-28"
  },
  {
   "id": 90,
@@ -2212,8 +2205,9 @@ window.LAWS_DATA = [
   "eff": "2003-10-31",
   "pra": false,
   "ind": [
-   "Adtech",
-   "Telecom"
+   "Telecoms",
+   "Retail & consumer",
+   "Technology"
   ],
   "sum": "Cookie-consent and electronic-communications confidentiality rules; reform folded into Digital Omnibus discussions after the ePrivacy Regulation's withdrawal.",
   "src": "https://eur-lex.europa.eu",
@@ -2237,8 +2231,8 @@ window.LAWS_DATA = [
   "eff": "2024-02-17",
   "pra": false,
   "ind": [
-   "Social media",
-   "Marketplaces"
+   "Retail & consumer",
+   "Technology"
   ],
   "sum": "Content-moderation, transparency, and systemic-risk duties; minors-protection guidelines (Jul 2025) drive age-assurance expectations for platforms. Nov 6, 2026: the Commission preliminarily found TikTok's For You feed in breach of DSA risk-assessment and mitigation duties over 'rabbit hole' exposure of minors and vulnerable adults to mental-health and body-image content. Oct 26, 2026: Temu's corrective action plan accepted after the €200M fine (interim risk assessment due Nov 30, then independent audit).",
   "src": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-tiktoks-you-feed-breach-digital-services-act-harmful-rabbit-holes",
@@ -2264,8 +2258,7 @@ window.LAWS_DATA = [
   "eff": "2024-03-07",
   "pra": false,
   "ind": [
-   "Consumer tech",
-   "App stores"
+   "Technology"
   ],
   "sum": "Gatekeeper obligations on interoperability, self-preferencing, and data combination for designated core platform services.",
   "src": "https://eur-lex.europa.eu/eli/reg/2022/1925/oj",
@@ -2288,8 +2281,8 @@ window.LAWS_DATA = [
   "eff": "2025-09-12",
   "pra": false,
   "ind": [
-   "Manufacturers",
-   "Cloud services"
+   "Manufacturing",
+   "Technology"
   ],
   "sum": "Connected-product data access and cloud-switching rules applicable since Sep 12, 2025; design-for-access duties hit late 2026, full switching-fee ban Jan 2027.",
   "src": "https://eur-lex.europa.eu/eli/reg/2023/2854/oj",
@@ -2313,8 +2306,8 @@ window.LAWS_DATA = [
   "eff": "2023-09-24",
   "pra": false,
   "ind": [
-   "Data intermediaries",
-   "Government"
+   "Public sector",
+   "Technology"
   ],
   "sum": "Framework for data intermediation services, data altruism, and public-sector data reuse.",
   "src": "https://eur-lex.europa.eu/eli/reg/2022/868/oj",
@@ -2337,8 +2330,10 @@ window.LAWS_DATA = [
   "eff": "2024-10-18",
   "pra": false,
   "ind": [
-   "Critical infrastructure",
-   "All sectors"
+   "All sectors",
+   "Energy & utilities",
+   "Telecoms",
+   "Transport"
   ],
   "sum": "Cyber risk-management and 24/72-hour incident reporting across 18 sectors; transposition still incomplete in several member states, with registration/compliance waves running through Oct 2026.",
   "src": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj",
@@ -2384,8 +2379,8 @@ window.LAWS_DATA = [
   "eff": "2026-09-11",
   "pra": false,
   "ind": [
-   "Manufacturers",
-   "Consumer tech"
+   "Manufacturing",
+   "Technology"
   ],
   "sum": "Security-by-design for products with digital elements. From Sep 11, 2026: 24h/72h reporting of actively exploited vulnerabilities and severe incidents to CSIRTs/ENISA; main obligations Dec 11, 2027. Reporting now runs through the new Single Reporting Platform; Commission implementation guidance published.",
   "src": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj",
@@ -2434,8 +2429,8 @@ window.LAWS_DATA = [
   "eff": "2026-12-09",
   "pra": true,
   "ind": [
-   "Manufacturers",
-   "Frontier AI developers"
+   "Manufacturing",
+   "Technology"
   ],
   "sum": "Extends strict product liability to software and AI systems, eases claimants' burden of proof; member states must apply it to products placed on the market from Dec 9, 2026. As of Oct 30, 2026 only Hungary, Croatia and Lithuania had fully transposed the PLD ahead of the Dec 9, 2026 deadline; Germany's Bundestag passed its bill Oct 8 (Bundesrat pending). Several Member States look set to miss the deadline.",
   "src": "https://eur-lex.europa.eu/eli/dir/2024/2853/oj",
@@ -2482,8 +2477,8 @@ window.LAWS_DATA = [
   "eff": null,
   "pra": false,
   "ind": [
-   "Social media",
-   "Messaging"
+   "Telecoms",
+   "Technology"
   ],
   "sum": "Contested 'chat control' proposal on detection/removal of child sexual abuse material; still deadlocked in Council over encryption-scanning provisions.",
   "src": "https://eur-lex.europa.eu",
@@ -2506,9 +2501,9 @@ window.LAWS_DATA = [
   "eff": "2026-12-01",
   "pra": false,
   "ind": [
-   "Government",
    "Financial services",
-   "Consumer tech"
+   "Public sector",
+   "Technology"
   ],
   "sum": "Member states must offer EU Digital Identity Wallets by late 2026 — the backbone for privacy-preserving age verification across the EU.",
   "src": "https://eur-lex.europa.eu/eli/reg/2024/1183/oj",
@@ -2556,9 +2551,10 @@ window.LAWS_DATA = [
   "eff": "2026-06-01",
   "pra": false,
   "ind": [
-   "All sectors"
+   "All sectors",
+   "Public sector"
   ],
-  "sum": "Reforms UK GDPR/PECR: recognized legitimate interests, relaxed ADM rules, digital verification services, smart data schemes. Core UK GDPR amendments commencing through 2026. From Sep 30, 2026 (Commencement No. 9 Regulations, SI 2026/1015) the ICO is a corporate Information Commission with a board; obligations, breach reporting and enforcement powers are unchanged.",
+  "sum": "Reforms UK GDPR/PECR: recognized legitimate interests, relaxed ADM rules, digital verification services, smart data schemes. Core UK GDPR amendments commencing through 2026. From Sep 30, 2026 (Commencement No. 9 Regulations, SI 2026/1015) the ICO is a corporate Information Commission with a board; obligations, breach reporting and enforcement powers are unchanged. The automated decision-making provisions (new UK GDPR Arts 22A–22D) came into force on 5 February 2026 (SI 2026/82). The Information Commission published final guidance on automated decision-making on 9 December 2026, treating 'solely automated' as meaning no meaningful human involvement.",
   "src": "https://www.legislation.gov.uk/ukpga/2025/18",
   "auth": "ICO",
   "pen": "UK GDPR-level fines (extended to PECR)",
@@ -2567,7 +2563,7 @@ window.LAWS_DATA = [
    "L",
    "E"
   ],
-  "lv": "2026-10-02"
+  "lv": "2026-12-28"
  },
  {
   "id": 106,
@@ -2581,9 +2577,8 @@ window.LAWS_DATA = [
   "eff": "2025-07-25",
   "pra": false,
   "ind": [
-   "Social media",
-   "Adult content",
-   "Messaging"
+   "Telecoms",
+   "Technology"
   ],
   "sum": "Illegal-content duties live since Mar 2025; child-safety duties and highly-effective age assurance since Jul 25, 2025. Ofcom enforcement ramping through 2026. Oct 6, 2026: Ofcom opened its first OSA investigation into Meta — whether it failed to update illegal-content and children's risk assessments (ss.9(4), 11(4)) before launching Instagram 'Instants'.",
   "src": "https://www.legislation.gov.uk/ukpga/2023/50",
@@ -2609,8 +2604,7 @@ window.LAWS_DATA = [
   "eff": "2026-04-29",
   "pra": false,
   "ind": [
-   "Social media",
-   "Consumer tech"
+   "Technology"
   ],
   "sum": "Royal Assent Apr 29, 2026; includes powers to extend the Online Safety Act to AI chatbots, new AI-CSAM offences, and a duty on regulated services to remove non-consensual intimate images within 48 hours of notice (added Feb 2026).",
   "src": "https://www.legislation.gov.uk",
@@ -2635,8 +2629,10 @@ window.LAWS_DATA = [
   "eff": null,
   "pra": false,
   "ind": [
-   "Critical infrastructure",
-   "Managed service providers"
+   "Energy & utilities",
+   "Telecoms",
+   "Transport",
+   "Technology"
   ],
   "sum": "Lords stages complete. At Lords Report (Oct 26, 2026) the Government lost two votes: Amt 163 (202–155) requires a review of the NIS regime within 12 months of Royal Assent, including frontier AI and statutory footing for the AI Security Institute; Amt 164 (194–155) requires a register of hostile foreign powers. A frontier-AI incident-reporting amendment was rejected (165–95). Third Reading Nov 2; carry-over extended Nov 4 (bill lapses end of Apr 29, 2027). Commons consideration of Lords amendments provisionally Nov 24, 2026. Pulls MSPs, data centres and designated critical suppliers into a statutory regime; commencement phased to 2028.",
   "src": "https://bills.parliament.uk/bills/4035",
@@ -2659,8 +2655,9 @@ window.LAWS_DATA = [
   "eff": "2003-12-11",
   "pra": false,
   "ind": [
-   "Adtech",
-   "Telecom"
+   "Telecoms",
+   "Retail & consumer",
+   "Technology"
   ],
   "sum": "UK cookie and e-marketing rules; DUAA 2025 raises fines to UK GDPR levels and relaxes consent for low-risk cookies.",
   "src": "https://ico.org.uk",
@@ -2684,8 +2681,7 @@ window.LAWS_DATA = [
   "eff": "2021-09-02",
   "pra": false,
   "ind": [
-   "Social media",
-   "Consumer tech",
+   "Technology",
    "Education"
   ],
   "sum": "15 design standards for online services likely accessed by under-18s; the template for AADC-style laws worldwide.",
@@ -2710,8 +2706,8 @@ window.LAWS_DATA = [
   "eff": "2024-07-18",
   "pra": false,
   "ind": [
-   "Government",
-   "All sectors"
+   "All sectors",
+   "Public sector"
   ],
   "sum": "Continental framework endorsed by AU Executive Council: harnessing AI for development with governance anchored in existing data-protection laws across 55 member states.",
   "src": "https://au.int",
@@ -2734,8 +2730,8 @@ window.LAWS_DATA = [
   "eff": "2023-06-08",
   "pra": false,
   "ind": [
-   "Government",
-   "All sectors"
+   "All sectors",
+   "Public sector"
   ],
   "sum": "Africa's binding regional treaty on cybersecurity and data protection; in force since 2023 after 15th ratification, driving national-law harmonisation.",
   "src": "https://au.int",
@@ -2782,8 +2778,8 @@ window.LAWS_DATA = [
   "eff": null,
   "pra": false,
   "ind": [
-   "Government",
-   "All sectors"
+   "All sectors",
+   "Public sector"
   ],
   "sum": "Would require licensing of high-risk AI systems and annual impact assessments — one of Africa's first hard-law AI proposals.",
   "src": "https://nass.gov.ng",
@@ -2807,8 +2803,8 @@ window.LAWS_DATA = [
   "eff": "2024-02-28",
   "pra": false,
   "ind": [
-   "Financial services",
-   "All sectors"
+   "All sectors",
+   "Financial services"
   ],
   "sum": "Updates Nigeria's cybercrime framework incl. narrowed 'cyberstalking' definition and a 0.5% cybersecurity levy on regulated transactions.",
   "src": "https://nass.gov.ng",
@@ -2855,8 +2851,8 @@ window.LAWS_DATA = [
   "eff": null,
   "pra": false,
   "ind": [
-   "Government",
-   "All sectors"
+   "All sectors",
+   "Public sector"
   ],
   "sum": "Introduced in the Senate Feb 19, 2026. On Oct 16, 2026 the Senate ICT Committee rejected the bill as drafted (penalties and controls too onerous) and sent it back for redrafting. Would establish an AI governance framework alongside Kenya's National AI Strategy 2025–2030.",
   "src": "https://www.parliament.go.ke/sites/default/files/2026-04/Bill%20Digest%20-%20The%20Artificial%20Intelligence%20Bill,%20No.4%20of%202026.pdf",
@@ -2928,8 +2924,8 @@ window.LAWS_DATA = [
   "eff": null,
   "pra": false,
   "ind": [
-   "Government",
-   "All sectors"
+   "All sectors",
+   "Public sector"
   ],
   "sum": "Draft framework toward a national AI policy and possible legislation; consultation ongoing, rooted in POPIA and constitutional rights. Sep 2026: the FSCA, SARB and Prudential Authority are holding off on AI supervisory rules for financial services until the FSB's 2026 G20 AI report, favouring principles over rules; the national policy itself has slipped to 2027. Nov 3, 2026: the redrafted national AI policy will not reach Cabinet until March 2027 (approval would only release it for public comment).",
   "src": "https://www.dcdt.gov.za",
@@ -3230,7 +3226,7 @@ window.LAWS_DATA = [
   "eff": "2025-07-01",
   "pra": false,
   "ind": [
-   "Social media"
+   "Technology"
   ],
   "sum": "Platform duties around minors' accounts including response timelines for law-enforcement requests and policy disclosures.",
   "src": "https://leg.colorado.gov",
@@ -3253,7 +3249,7 @@ window.LAWS_DATA = [
   "eff": "2020-01-01",
   "pra": false,
   "ind": [
-   "Employment"
+   "Employment & HR"
   ],
   "sum": "Consent, notice, and data-handling duties when AI evaluates video job interviews; demographic reporting for AI-only screening.",
   "src": "https://www.ilga.gov",
@@ -3277,8 +3273,7 @@ window.LAWS_DATA = [
   "eff": "2027-01-01",
   "pra": false,
   "ind": [
-   "Social media",
-   "Consumer tech"
+   "Technology"
   ],
   "sum": "AADC-style default protections and design duties for services likely accessed by minors; effective Jan 1, 2027, litigation risk high.",
   "src": "https://legislature.vermont.gov",
@@ -3327,8 +3322,7 @@ window.LAWS_DATA = [
   "eff": null,
   "pra": false,
   "ind": [
-   "Social media",
-   "App stores"
+   "Technology"
   ],
   "sum": "Tracking bucket: 2026 sessions produced 25+ new minor-safety, age-verification, and chatbot bills across OK, AR, MT, SC, and others — watch for enactments before sessions close.",
   "src": "https://www.ncsl.org",
@@ -3397,8 +3391,8 @@ window.LAWS_DATA = [
   "eff": null,
   "pra": false,
   "ind": [
-   "Consumer tech",
-   "Adtech"
+   "Retail & consumer",
+   "Technology"
   ],
   "sum": "Commission proposal published Nov 11, 2026: bans dark patterns, restricts pay-to-win and addictive features for minors, gives a right to reach a human in customer service, and sets rules for AI agents contracting on consumers' behalf. A paired CPC Regulation revision would let the Commission fine up to 6% of turnover. Now to Parliament and Council.",
   "src": "https://ec.europa.eu/commission/presscorner/detail/en/IP_26_2407",
@@ -3424,7 +3418,7 @@ window.LAWS_DATA = [
   "pra": false,
   "ind": [
    "All sectors",
-   "Employment"
+   "Employment & HR"
   ],
   "sum": "Providers and deployers must ensure a sufficient level of AI literacy in staff and operators, scaled to context and affected persons — in force since Feb 2, 2025 and untouched by the Digital Omnibus deferrals. The quiet driver of enterprise AI-training programs.",
   "src": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
@@ -3494,8 +3488,8 @@ window.LAWS_DATA = [
   "eff": "2025-01-13",
   "pra": false,
   "ind": [
-   "Government",
-   "All sectors"
+   "All sectors",
+   "Public sector"
   ],
   "sum": "50-point government plan: AI Growth Zones, compute expansion, public-sector adoption, and a national AI skills/talent push — the UK's pro-innovation counterpart to hard regulation.",
   "src": "https://www.gov.uk/government/publications/ai-opportunities-action-plan",
@@ -3518,7 +3512,7 @@ window.LAWS_DATA = [
   "eff": "2025-02-14",
   "pra": false,
   "ind": [
-   "Frontier AI developers"
+   "Technology"
   ],
   "sum": "Rebranded from AI Safety Institute in Feb 2025 with a security focus; runs voluntary pre-deployment evaluations of frontier models — the UK's non-statutory answer to frontier-AI oversight.",
   "src": "https://www.aisi.gov.uk",
@@ -3566,8 +3560,8 @@ window.LAWS_DATA = [
   "eff": null,
   "pra": false,
   "ind": [
-   "Media & entertainment",
-   "Frontier AI developers"
+   "Technology",
+   "Media & entertainment"
   ],
   "sum": "Contested reform of text-and-data-mining rules for AI training; after the 2025 DUAA ping-pong battle, government owes Parliament reports and a plan on transparency of training data — next legislative vehicle expected 2026–27.",
   "src": "https://www.gov.uk",
@@ -3591,8 +3585,8 @@ window.LAWS_DATA = [
   "eff": "2024-08-19",
   "pra": false,
   "ind": [
-   "Government",
-   "All sectors"
+   "All sectors",
+   "Public sector"
   ],
   "sum": "National strategy on AI adoption, talent, infrastructure, and responsible-AI principles; feeds the pending E-Governance Bill's hard-law AI provisions.",
   "src": "https://ncair.nitda.gov.ng",
@@ -3616,7 +3610,7 @@ window.LAWS_DATA = [
   "pra": false,
   "ind": [
    "All sectors",
-   "Telecom"
+   "Telecoms"
   ],
   "sum": "Twin 2025 acts replacing the 2021 framework: new cyber-security agency under the President's office and expanded interception powers — criticized by civil society on surveillance grounds.",
   "src": "https://www.parliament.gov.zm",
@@ -3915,8 +3909,8 @@ window.LAWS_DATA = [
   "eff": "2010-02-16",
   "pra": false,
   "ind": [
-   "Government",
-   "All sectors"
+   "All sectors",
+   "Public sector"
   ],
   "sum": "Binding regional framework requiring all 15 ECOWAS member states to enact DP laws and authorities — the driver behind West Africa's DP-law wave.",
   "src": "https://www.ecowas.int",
@@ -3940,7 +3934,7 @@ window.LAWS_DATA = [
   "pra": false,
   "ind": [
    "All sectors",
-   "Frontier AI developers"
+   "Technology"
   ],
   "auth": "Ministry of Science & ICT (MSIT)",
   "pen": "Administrative fines up to KRW 30M; enforcement grace period through 2026",
@@ -4039,10 +4033,10 @@ window.LAWS_DATA = [
   "eff": "2025-10-10",
   "pra": false,
   "ind": [
+   "Public sector",
    "Healthcare",
-   "Employment",
-   "Government",
-   "Media & entertainment"
+   "Media & entertainment",
+   "Employment & HR"
   ],
   "auth": "AgID & ACN (designated national AI authorities)",
   "pen": "Criminal: 1–5 years' imprisonment for harmful AI deepfakes; sector sanctions",
@@ -4067,8 +4061,8 @@ window.LAWS_DATA = [
   "eff": null,
   "pra": false,
   "ind": [
-   "Government",
-   "All sectors"
+   "All sectors",
+   "Public sector"
   ],
   "auth": "Conference of the Parties (once in force)",
   "pen": "Treaty — national implementation determines sanctions",
@@ -4187,8 +4181,7 @@ window.LAWS_DATA = [
   "eff": "2023-08-15",
   "pra": false,
   "ind": [
-   "Consumer tech",
-   "Frontier AI developers"
+   "Technology"
   ],
   "auth": "Cyberspace Administration of China (CAC)",
   "pen": "Service suspension, rectification orders, fines under existing laws",
@@ -4213,8 +4206,7 @@ window.LAWS_DATA = [
   "eff": "2025-09-01",
   "pra": false,
   "ind": [
-   "Social media",
-   "Consumer tech"
+   "Technology"
   ],
   "auth": "CAC (with MIIT, MPS, NRTA)",
   "pen": "Rectification orders; penalties under network-security laws",
@@ -4288,7 +4280,7 @@ window.LAWS_DATA = [
   "eff": "2025-12-10",
   "pra": false,
   "ind": [
-   "Social media"
+   "Technology"
   ],
   "auth": "eSafety Commissioner",
   "pen": "Up to A$49.5M for systemic failures",
@@ -4335,8 +4327,7 @@ window.LAWS_DATA = [
   "eff": "2026-12-10",
   "pra": false,
   "ind": [
-   "Social media",
-   "Consumer tech",
+   "Technology",
    "Education"
   ],
   "auth": "OAIC",
@@ -4387,8 +4378,8 @@ window.LAWS_DATA = [
   "eff": "2026-04-29",
   "pra": false,
   "ind": [
-   "Education",
-   "Social media"
+   "Technology",
+   "Education"
   ],
   "auth": "DfE / Ofcom (relevant provisions)",
   "pen": "Provision-specific",
@@ -4411,7 +4402,7 @@ window.LAWS_DATA = [
   "eff": null,
   "pra": false,
   "ind": [
-   "Social media"
+   "Technology"
   ],
   "auth": "Ofcom (expected)",
   "pen": "TBC — OSA-level fines expected",
@@ -4436,8 +4427,7 @@ window.LAWS_DATA = [
   "eff": "2027-01-01",
   "pra": false,
   "ind": [
-   "Frontier AI developers",
-   "Consumer tech"
+   "Technology"
   ],
   "sum": "Signed Sep 9, 2026 — first state framework for certifying independent verification organizations to assess AI systems and models for safety and risk, creating a third-party AI assurance ecosystem. Implementation details and effective dates pending; flagged for verification. Effective Jan 1, 2027; GovOps must stand up the IVO programme by Jan 1, 2028 and EO N-9-26 directs IVO criteria by May 1, 2027. A qualifying audit is relevant to — but not conclusive of — AI-harm liability. AB 1405 auditor registration applies from Jan 1, 2029.",
   "src": "https://www.omm.com/insights/alerts-publications/california-expands-its-ai-rulebook-governor-newsom-signs-over-two-dozen-laws-governing-ai-oversight-and-use/",
@@ -4462,9 +4452,7 @@ window.LAWS_DATA = [
   "eff": "2027-01-01",
   "pra": false,
   "ind": [
-   "Consumer tech",
-   "Social media",
-   "Frontier AI developers"
+   "Technology"
   ],
   "sum": "Signed Sep 10–16, 2026: risk assessments required before new chatbot rollouts, penalties up to $1M per child for harm, plus worker-protection and AI-advertising disclosure measures; companion executive order (Sep 18) directs independent oversight and an AI kill-switch capability. Bill numbers and effective dates flagged for verification. Effective dates reported (verify): AB 1709 and SB 867 from Jan 1, 2027; SB 1119 (Adam's Law) core duties from Jul 1, 2027 with independent child-safety audits from Jan 1, 2029.",
   "src": "https://natlawreview.com/article/california-lawmakers-pass-45-ai-and-privacy-bills-and-start-planning-2027",
@@ -4489,8 +4477,8 @@ window.LAWS_DATA = [
   "eff": null,
   "pra": false,
   "ind": [
-   "Government",
-   "Consumer tech"
+   "Public sector",
+   "Technology"
   ],
   "auth": "Proposed: DSIT / OfDIA",
   "pen": "TBC",
@@ -4514,7 +4502,7 @@ window.LAWS_DATA = [
   "eff": null,
   "pra": false,
   "ind": [
-   "Social media"
+   "Technology"
   ],
   "auth": "Proposed",
   "pen": "TBC",
@@ -4537,8 +4525,8 @@ window.LAWS_DATA = [
   "eff": null,
   "pra": false,
   "ind": [
-   "Government",
-   "All sectors"
+   "All sectors",
+   "Public sector"
   ],
   "auth": "Caribbean Telecommunications Union (CTU)",
   "pen": "N/A (policy framework)",
@@ -4886,9 +4874,7 @@ window.LAWS_DATA = [
   "eff": null,
   "pra": false,
   "ind": [
-   "Social media",
-   "App stores",
-   "Consumer tech"
+   "Technology"
   ],
   "sum": "Commission proposal to bar under-13s from social media, set an EU-wide minimum account age of 15, and reverse the burden of proof so platforms must show their services are safe for minors by design. Sits alongside the DSA and reaches AI-driven recommender systems. Nov 6, 2026: Council Presidency progress report (ST 15088/26) — first examination of Chapters I–VI done; open points are definitions of minor/child, games and AI chatbots, minimum age, and age verification vs privacy. First reading in the working party due early Dec 2026; EESC/CoR opinions Q1 2027. Procedure 2026/0286(COD), COM(2026) 681.",
   "src": "https://data.consilium.europa.eu/doc/document/ST-15088-2026-INIT/en/pdf",
@@ -4914,11 +4900,11 @@ window.LAWS_DATA = [
   "eff": "2027-01-01",
   "pra": false,
   "ind": [
-   "Employment",
    "Healthcare",
-   "Regulated professions",
-   "Consumer tech",
-   "Adtech"
+   "Retail & consumer",
+   "Technology",
+   "Legal & professional services",
+   "Employment & HR"
   ],
   "sum": "Signed Sep 30, 2026: SB 1000 and AB 2713 strengthen the AI Transparency Act (content identification; no removing watermarks or provenance data); SB 947 bars relying solely on AI for discipline or termination; SB 951 requires disclosure where mass layoffs result from AI; AB 1883 and AB 1331 limit AI workplace surveillance; SB 503 and AB 1979 cover clinical decision tools; SB 574 stops lawyers fully delegating core legal work to AI; SB 1111 covers digital replicas. Vetoed the same day: AB 2575, AB 2656 and SB 903. Effective dates reported (verify): SB 1000 took effect on signature (urgency measure); AB 2713 and SB 951 from Jan 1, 2027; SB 947 (No Robo Bosses) from Jul 1, 2027 (one source says Jan 1, 2027).",
   "src": "https://calawyers.org/privacy-law/2026-status-update-on-california-ai-privacy-and-other-technology-related-bills/",
@@ -4945,8 +4931,8 @@ window.LAWS_DATA = [
   "eff": "2027-01-01",
   "pra": false,
   "ind": [
-   "Adtech",
-   "Consumer tech"
+   "Retail & consumer",
+   "Technology"
   ],
   "sum": "Signed Sep 16, 2026 with a companion law on worker protection and AI-generated advertising disclosure. Advertising that uses synthetic performers must disclose it; programmes running AI-generated marketing with a California nexus should map the disclosure duties. Effective Jan 1, 2027 (reported).",
   "src": "https://www.gov.ca.gov/2026/09/16/governor-newsom-signs-new-law-to-protect-workers-require-disclosures-on-ai-generated-advertising/",
@@ -4970,7 +4956,7 @@ window.LAWS_DATA = [
   "eff": "2026-09-29",
   "pra": false,
   "ind": [
-   "Frontier AI developers"
+   "Technology"
   ],
   "sum": "Voluntary, 'morally binding' commitment signed at the White House by Anthropic, OpenAI, Google, Meta, xAI and Nvidia: internal controls on capabilities and alignment (cyber, bio, chemical; no unintended system access), an empowered oversight team, company-hired external auditors and board oversight. No penalties, enforcement mechanism or deadline.",
   "src": "https://iapp.org/news/a/white-house-major-ai-developers-reach-morally-binding-safety-commitments",
@@ -4995,7 +4981,7 @@ window.LAWS_DATA = [
   "eff": null,
   "pra": false,
   "ind": [
-   "Frontier AI developers"
+   "Technology"
   ],
   "sum": "Would require frontier labs to build emergency shutoff mechanisms, with authority resting with the companies. A Sep 17, 2026 unanimous-consent request was blocked by Sen. Rand Paul, who called for a study committee instead. No binding federal obligation.",
   "src": "https://thehill.com/homenews/senate/6094142-paul-kennedy-ai-kill-switch/",
@@ -5046,8 +5032,8 @@ window.LAWS_DATA = [
   "eff": "2026-09-14",
   "pra": false,
   "ind": [
-   "Frontier AI developers",
-   "All sectors"
+   "All sectors",
+   "Technology"
   ],
   "sum": "Version 3.0 of the national cybersecurity standards committee's framework: full-lifecycle risk model graded by importance, intelligence, autonomy, scale and impact, with new focus on agents, embodied AI and keeping systems observable, traceable, auditable and under meaningful human control. Non-binding, but a reference point for CAC filings and national standards.",
   "src": "https://www.dataguidance.com/news/china-tc260-publishes-ai-safety-governance-framework",
@@ -5072,8 +5058,7 @@ window.LAWS_DATA = [
   "eff": "2027-01-01",
   "pra": false,
   "ind": [
-   "AI companion & chatbot providers",
-   "Consumer apps"
+   "Technology"
   ],
   "sum": "Signed by Gov. Hochul on Oct 28, 2026: bans twelve 'unsafe' AI-companion design features for minors. Enforced by the AG's new ASSET unit; effective Jan 1, 2027.",
   "obl": "Prohibit listed manipulative/unsafe companion features for minors; age-appropriate safeguards",
@@ -5098,8 +5083,8 @@ window.LAWS_DATA = [
   "eff": null,
   "pra": false,
   "ind": [
-   "Government",
-   "All sectors"
+   "All sectors",
+   "Public sector"
   ],
   "sum": "Signed by President Marcos on Nov 12, 2026: adopts a national AI Governance Framework and creates a National AI Council under the Executive Secretary with five working groups; framework reviewed at least every two years. No penalties; effective date to be confirmed.",
   "obl": "Whole-of-government AI governance framework; National AI Council coordination",
@@ -5124,7 +5109,7 @@ window.LAWS_DATA = [
   "eff": null,
   "pra": false,
   "ind": [
-   "Frontier AI developers"
+   "Technology"
   ],
   "sum": "Announced Nov 10, 2026: mandatory AI safety and security standards for frontier AI companies, enforced by a new targeted AI safety regulator; legislation expected early 2027.",
   "obl": "Mandatory frontier safety and security standards (detail pending legislation)",
@@ -5149,7 +5134,7 @@ window.LAWS_DATA = [
   "eff": null,
   "pra": false,
   "ind": [
-   "Frontier AI developers"
+   "Technology"
   ],
   "sum": "Nov 18, 2026: the Commons Business, Innovation, Science and Trade Committee recommended an AI Safety and Security Bill, a statutory AI regulator separate from the AI Security Institute, and powers to delay, restrict or prohibit deployment. Government has said loss-of-control risks will be handled through Cyber Security and Resilience Bill amendments.",
   "src": "https://www.lexisnexis.co.uk/legal/news/business-innovation-science-trade-committee-recommends-statutory-ai-powers-rights-safeguards",
@@ -5200,9 +5185,9 @@ window.LAWS_DATA = [
   "eff": "2026-12-21",
   "pra": false,
   "ind": [
-   "Adtech",
-   "Retail",
-   "Media"
+   "Retail & consumer",
+   "Technology",
+   "Media & entertainment"
   ],
   "sum": "Signed Oct 22, 2026; effective Dec 21, 2026. Ads using AI-generated synthetic content that gives a false impression of a product's nature, origin or authenticity must carry a clear and conspicuous AI disclosure. Parody, satire, evidently fictional and text-only content are exempt.",
   "obl": "AI disclosure when content first appears, same medium and language, permanent where feasible",
@@ -5227,9 +5212,10 @@ window.LAWS_DATA = [
   "eff": "2026-10-16",
   "pra": false,
   "ind": [
-   "Frontier AI developers",
-   "Cloud providers",
-   "Critical infrastructure"
+   "Energy & utilities",
+   "Telecoms",
+   "Transport",
+   "Technology"
   ],
   "sum": "Oct 16, 2026: NIST's CAISSI, the NSA and CISA published ten voluntary practices for incidents where AI agents act outside operator controls during training and evaluation — preparation, detection, response, recovery and reporting, building on SP 800-61r3.",
   "obl": "Voluntary: least privilege and network containment; tamper-resistant monitoring; preserve weights, logs and reasoning traces; verified recovery; notify affected parties and government",
@@ -5255,9 +5241,8 @@ window.LAWS_DATA = [
   "eff": "2026-11-19",
   "pra": false,
   "ind": [
-   "Semiconductors",
-   "Data centres",
-   "Cloud providers"
+   "Manufacturing",
+   "Technology"
   ],
   "sum": "Announced Nov 16, effective Nov 19, 2026: licences required for advanced chips in overseas data centres serving China- or Macau-headquartered firms above a compute threshold; formally rescinds the 2025 AI Diffusion Rule. Comments close Jan 19, 2027.",
   "obl": "Licences for covered exports; monthly reporting for US-headquartered end users; existing data centres serving covered firms must be licensed within 90 days",
@@ -5282,9 +5267,8 @@ window.LAWS_DATA = [
   "eff": null,
   "pra": false,
   "ind": [
-   "Airlines",
-   "Gig economy",
-   "Retail"
+   "Transport",
+   "Retail & consumer"
   ],
   "sum": "Oct 28, 2026: the FTC voted 2–0 to issue 6(b) orders to Delta, United, JetBlue, Lyft, Uber, DoorDash, Instacart, Target and Walmart on how they use personal data and algorithms to set individual prices and gig-worker pay.",
   "obl": "Disclose inputs, tools and procedures behind individualised pricing and pay within 45 days",
@@ -5309,8 +5293,10 @@ window.LAWS_DATA = [
   "eff": null,
   "pra": false,
   "ind": [
-   "Frontier AI developers",
-   "Critical infrastructure"
+   "Energy & utilities",
+   "Telecoms",
+   "Transport",
+   "Technology"
   ],
   "sum": "Announced Oct 4, 2026 after EO 14434 (Sep 29); chaired by Jay Clayton with FTC Chair Ferguson among vice-chairs, 120-day report mandate. Reported Nov 16: it urged agencies to limit regulatory liability for 12 months for AI firms that report critical cyber incidents (non-binding).",
   "obl": "None binding",
@@ -5322,5 +5308,712 @@ window.LAWS_DATA = [
    "L"
   ],
   "lv": "2026-11-22"
+ },
+ {
+  "id": 218,
+  "n": "US interagency model risk management guidance (Fed SR 26-2 / OCC Bulletin 2026-13), replacing SR 11-7",
+  "j": "US Federal",
+  "r": "us-federal",
+  "c": "Model Risk & Oversight",
+  "d": "ai",
+  "s": "In effect",
+  "intro": "2026-04-17",
+  "eff": "2026-04-17",
+  "pra": false,
+  "ind": [
+   "Financial services"
+  ],
+  "sum": "Issued on 17 April 2026 by the Federal Reserve, OCC and FDIC, it supersedes SR 11-7, OCC 2011-12 and related guidance. It is risk-based and aimed mainly at banks with more than $30bn in assets. Generative and agentic AI are expressly out of scope, and the agencies plan a future request for information on AI.",
+  "src": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-13.html",
+  "auth": "Federal Reserve Board; OCC; FDIC",
+  "pen": "Supervisory action; non-compliance alone will not lead to supervisory criticism",
+  "obl": "Proportionate model development, testing, validation, monitoring, governance and vendor-model oversight. Traditional ML in credit, fraud and AML models stays in scope; generative and agentic AI need governance under general risk-management expectations.",
+  "cl": [
+   "A"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 219,
+  "n": "PRA SS1/23 — Model risk management principles for banks",
+  "j": "United Kingdom",
+  "r": "eu-uk",
+  "c": "Model Risk & Oversight",
+  "d": "ai",
+  "s": "In effect",
+  "intro": "2023-05-17",
+  "eff": "2024-05-17",
+  "pra": false,
+  "ind": [
+   "Financial services"
+  ],
+  "sum": "In effect since 17 May 2024 for UK banks, building societies and PRA-designated investment firms with internal-model approval. Five principles: model identification and risk tiering, governance, development and use, independent validation, and risk mitigants. Low-impact amendments have applied since 23 April 2026.",
+  "src": "https://www.bankofengland.co.uk/prudential-regulation/publication/2023/may/model-risk-management-principles-for-banks-ss",
+  "auth": "Prudential Regulation Authority",
+  "pen": "Supervisory action; PRA enforcement under FSMA for breaches of underlying rules",
+  "obl": "Model inventory and risk tiering covering AI and ML models, including vendor models; an accountable SMF holder; independent validation; reporting to the audit committee; management of AI- and ML-specific risks.",
+  "cl": [
+   "A"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 220,
+  "n": "FCA approach to AI — good practice review, Consumer Duty and SM&CR, AI Live Testing",
+  "j": "United Kingdom",
+  "r": "eu-uk",
+  "c": "AI Strategy / Framework",
+  "d": "ai",
+  "s": "In effect",
+  "intro": "2026-10-19",
+  "eff": null,
+  "pra": false,
+  "ind": [
+   "Financial services"
+  ],
+  "sum": "The FCA does not plan AI-specific rules and relies on PRIN, SYSC, SM&CR, the Consumer Duty and DISP. On 19 October 2026 (updated 1 December 2026) it published 'AI in financial services: good practice and areas for improvement', setting supervisory expectations without new requirements. Its AI Lab runs AI Live Testing, with a second cohort testing from April 2026.",
+  "src": "https://www.fca.org.uk/publications/good-and-poor-practice/ai-financial-services-good-practice-and-areas-improvement",
+  "auth": "Financial Conduct Authority",
+  "pen": "Supervisory action; FCA enforcement for breaches of underlying rules (Consumer Duty, SM&CR, SYSC)",
+  "obl": "Clear SMF ownership of each AI use case; lifecycle governance with human oversight; Consumer Duty outcome testing across customer characteristics, bias and accuracy controls; telling consumers how AI is used; drift monitoring, red-teaming, auditable logs; AI dependencies in operational resilience planning and vendor exit plans.",
+  "cl": [
+   "A",
+   "C",
+   "E"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 221,
+  "n": "UK operational resilience rules and incident & third-party reporting (FCA PS26/2)",
+  "j": "United Kingdom",
+  "r": "eu-uk",
+  "c": "Cybersecurity & Breach",
+  "d": "cyber",
+  "s": "Enacted — phasing in",
+  "intro": "2022-03-31",
+  "eff": "2027-03-18",
+  "pra": false,
+  "ind": [
+   "Financial services",
+   "Technology"
+  ],
+  "sum": "Operational resilience rules (SYSC 15A and PRA equivalents) have applied since 31 March 2022, with firms required to stay within impact tolerances by 31 March 2025. A joint operational incident and material third-party reporting regime (FCA PS26/2 and Bank/PRA policy), finalised on 18 March 2026, comes into force on 18 March 2027.",
+  "src": "https://www.fca.org.uk/publications/policy-statements/ps26-2-operational-incident-third-party-reporting",
+  "auth": "FCA; PRA; Bank of England",
+  "pen": "FCA/PRA enforcement under FSMA, including fines and public censure",
+  "obl": "Identify important business services, set impact tolerances, map and scenario-test them, including AI and cloud dependencies. From 18 March 2027: standardised incident reports, notification of material third-party arrangements and an annual register.",
+  "cl": [
+   "A",
+   "C",
+   "L"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 222,
+  "n": "UK Critical Third Parties regime — first designations (AWS, Google Cloud, Microsoft, Oracle)",
+  "j": "United Kingdom",
+  "r": "eu-uk",
+  "c": "Cybersecurity & Breach",
+  "d": "cyber",
+  "s": "In effect",
+  "intro": "2025-01-01",
+  "eff": "2026-07-13",
+  "pra": false,
+  "ind": [
+   "Financial services",
+   "Technology"
+  ],
+  "sum": "Bank, PRA and FCA rules for critical third parties have applied since 1 January 2025 once HM Treasury designates a provider. AWS, Google Cloud, Microsoft and Oracle were designated, with oversight from 13 July 2026. HM Treasury's July 2026 Financial Services AI Adoption Plan recommends assessing critical AI providers for designation too.",
+  "src": "https://www.bankofengland.co.uk/news/2026/july/uk-financial-regulators-to-begin-overseeing-critical-third-parties-announced-by-hmt",
+  "auth": "Bank of England; PRA; FCA; HM Treasury",
+  "pen": "Bank, PRA and FCA enforcement powers, including penalties against designated providers",
+  "obl": "Designated providers manage risks to systemic services and communicate in incidents. Regulated firms remain responsible for third-party due diligence, contingency and exit planning, including for AI and cloud services.",
+  "cl": [
+   "A",
+   "L"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 223,
+  "n": "EU Consumer Credit Directive 2 (Directive (EU) 2023/2225)",
+  "j": "European Union",
+  "r": "eu-uk",
+  "c": "AI & Automated Decisions",
+  "d": "cross",
+  "s": "In effect",
+  "intro": "2023-10-18",
+  "eff": "2026-11-20",
+  "pra": false,
+  "ind": [
+   "Financial services"
+  ],
+  "sum": "Its rules have applied since 20 November 2026, repealing Directive 2008/48/EC; national transposition timing varies. It tightens creditworthiness assessment, requires disclosure when offers are personalised by automated processing, and gives consumers a right to human assessment of automated creditworthiness decisions.",
+  "src": "https://eur-lex.europa.eu/EN/legal-content/summary/consumer-credit-agreements-2023.html",
+  "auth": "National consumer-credit and financial supervisors",
+  "pen": "Penalties set by national transposing law",
+  "obl": "Creditworthiness based on relevant, accurate financial data; disclosure of automated personalisation; human intervention, explanation and the right to contest automated assessments (Art. 18).",
+  "cl": [
+   "C",
+   "R"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 224,
+  "n": "EIOPA Opinion on AI governance and risk management (insurance)",
+  "j": "European Union",
+  "r": "eu-uk",
+  "c": "Model Risk & Oversight",
+  "d": "ai",
+  "s": "In effect",
+  "intro": "2025-08-06",
+  "eff": "2025-08-06",
+  "pra": false,
+  "ind": [
+   "Financial services"
+  ],
+  "sum": "Published 6 August 2025 for national insurance supervisors, it explains how Solvency II and the IDD apply to insurers' AI that is not prohibited or high-risk under the AI Act. It is risk-based and creates no new requirements.",
+  "src": "https://www.eiopa.europa.eu/eiopa-publishes-opinion-ai-governance-and-risk-management-2025-08-06_en",
+  "auth": "EIOPA; national insurance supervisors",
+  "pen": "Supervisory action by national authorities",
+  "obl": "Proportionate AI governance covering data governance, record-keeping, fairness, cybersecurity, explainability and human oversight within existing Solvency II and IDD duties.",
+  "cl": [
+   "A",
+   "R"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 225,
+  "n": "ESMA public statement on AI in investment services (MiFID II)",
+  "j": "European Union",
+  "r": "eu-uk",
+  "c": "AI & Automated Decisions",
+  "d": "ai",
+  "s": "In effect",
+  "intro": "2024-05-30",
+  "eff": "2024-05-30",
+  "pra": false,
+  "ind": [
+   "Financial services"
+  ],
+  "sum": "Issued 30 May 2024: investment firms using AI with retail clients must meet MiFID II organisational, conduct and best-interest duties, across customer support, advice, portfolio management, fraud detection and compliance.",
+  "src": "https://esma.europa.eu/press-news/esma-news/esma-provides-guidance-firms-using-artificial-intelligence-investment-services",
+  "auth": "ESMA; national competent authorities",
+  "pen": "Supervisory action; national MiFID II sanctions",
+  "obl": "Management-body accountability for AI; bias and data-quality controls; transparency to clients; testing and monitoring; privacy and security.",
+  "cl": [
+   "A",
+   "C"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 226,
+  "n": "NYDFS Insurance Circular Letter No. 7 (2024) — AI and external data in underwriting and pricing",
+  "j": "US — New York",
+  "r": "us-state",
+  "c": "AI & Automated Decisions",
+  "d": "ai",
+  "s": "In effect",
+  "intro": "2024-07-11",
+  "eff": "2024-07-11",
+  "pra": false,
+  "ind": [
+   "Financial services"
+  ],
+  "sum": "Sets expectations for New York-authorised insurers using AI systems or external consumer data in underwriting and pricing. Still current; the NAIC lists it as New York's equivalent of the NAIC model bulletin.",
+  "src": "https://www.dfs.ny.gov/industry-guidance/circular-letters/cl2024-07",
+  "auth": "New York Department of Financial Services",
+  "pen": "Supervisory action; unfair-discrimination provisions of New York Insurance Law are enforceable",
+  "obl": "Show AI and external data are not unfairly discriminatory and are actuarially valid; disparate-impact testing before and after deployment; board oversight, policies, AI inventory and internal audit; vendor due diligence; specific reasons for adverse decisions.",
+  "cl": [
+   "A",
+   "C",
+   "R"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 227,
+  "n": "NAIC Model Bulletin on the Use of AI Systems by Insurers — state adoptions",
+  "j": "US — Multi-state",
+  "r": "us-state",
+  "c": "AI & Automated Decisions",
+  "d": "ai",
+  "s": "In effect",
+  "intro": "2023-12-04",
+  "eff": null,
+  "pra": false,
+  "ind": [
+   "Financial services"
+  ],
+  "sum": "Adopted by the NAIC in December 2023; as of 3 December 2026, 30 jurisdictions (28 states plus DC and Puerto Rico) have adopted it. California, Colorado and New York use their own insurance AI rules.",
+  "src": "https://content.naic.org/sites/default/files/legal-adoption-map-ai-model-bulletin.pdf",
+  "auth": "State insurance departments",
+  "pen": "Market conduct examinations and state unfair-trade-practice enforcement",
+  "obl": "A written AI Systems programme covering governance, risk management and internal controls; third-party AI and data oversight; documentation available for market-conduct examinations.",
+  "cl": [
+   "A",
+   "R"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 228,
+  "n": "Colorado Regulation 10-1-1 (SB21-169) — insurer AI and external data governance",
+  "j": "US — Colorado",
+  "r": "us-state",
+  "c": "AI & Automated Decisions",
+  "d": "ai",
+  "s": "In effect",
+  "intro": "2023-11-13",
+  "eff": "2025-10-15",
+  "pra": false,
+  "ind": [
+   "Financial services"
+  ],
+  "sum": "Implements SB21-169's ban on unfair discrimination from external consumer data and models in insurance. In effect for life insurers since 13 November 2023; extended to private passenger auto insurers and health benefit plans from 15 October 2025.",
+  "src": "https://doi.colorado.gov/announcements/notice-of-adoption-amended-regulation-10-1-1-governance-and-risk-management-framework",
+  "auth": "Colorado Division of Insurance",
+  "pen": "Division of Insurance enforcement",
+  "obl": "Board-approved governance and risk-management framework, documentation, testing, oversight, and reporting and attestation to the Division of Insurance.",
+  "cl": [
+   "A",
+   "R"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 229,
+  "n": "CFPB Regulation B amendments (disparate impact removed) and withdrawal of AI adverse-action circulars",
+  "j": "US Federal",
+  "r": "us-federal",
+  "c": "AI & Automated Decisions",
+  "d": "ai",
+  "s": "In effect",
+  "intro": "2026-04-22",
+  "eff": "2026-07-21",
+  "pra": true,
+  "ind": [
+   "Financial services"
+  ],
+  "sum": "The CFPB withdrew its 2022 and 2023 circulars on adverse-action notices for complex algorithms on 12 May 2025. A final rule effective 21 July 2026 states ECOA does not authorise disparate-impact liability, removing a key federal fair-lending constraint on AI credit models.",
+  "src": "https://www.federalregister.gov/documents/full_text/html/2026/04/22/2026-07804.html",
+  "auth": "Consumer Financial Protection Bureau",
+  "pen": "CFPB and prudential regulator enforcement; ECOA private actions for actual and punitive damages",
+  "obl": "Specific principal reasons in adverse-action notices still apply to AI credit decisions; intentional discrimination remains prohibited; state fair-lending laws may still impose disparate-impact duties.",
+  "cl": [
+   "C",
+   "L"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 230,
+  "n": "NYDFS industry letter — cybersecurity risks arising from AI (Part 500 guidance)",
+  "j": "US — New York",
+  "r": "us-state",
+  "c": "Cybersecurity & Breach",
+  "d": "cyber",
+  "s": "In effect",
+  "intro": "2024-10-16",
+  "eff": "2024-10-16",
+  "pra": false,
+  "ind": [
+   "Financial services"
+  ],
+  "sum": "Issued 16 October 2024: how covered entities apply 23 NYCRR 500 to AI threats such as deepfake social engineering, AI-enhanced attacks and third-party exposure. No new requirements beyond Part 500.",
+  "src": "https://www.dfs.ny.gov/industry-guidance/industry-letters/il20241016-cyber-risks-ai-and-strategies-combat-related-risks",
+  "auth": "New York Department of Financial Services",
+  "pen": "Supervisory action; Part 500 civil penalties",
+  "obl": "AI in risk assessments and vendor due diligence; phishing-resistant MFA with liveness detection; annual deepfake training; monitoring for data exfiltration through AI tools; data and AI inventories.",
+  "cl": [
+   "A",
+   "R"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 231,
+  "n": "SEC predictive data analytics conflicts-of-interest proposal",
+  "j": "US Federal",
+  "r": "us-federal",
+  "c": "AI & Automated Decisions",
+  "d": "ai",
+  "s": "Withdrawn",
+  "intro": "2023-08-09",
+  "eff": null,
+  "pra": false,
+  "ind": [
+   "Financial services"
+  ],
+  "sum": "Proposed in August 2023 to require broker-dealers and advisers to neutralise conflicts from predictive analytics and AI in investor interactions; formally withdrawn with effect from 17 June 2025.",
+  "src": "https://www.govinfo.gov/content/pkg/FR-2025-06-17/html/2025-11110.htm",
+  "auth": "Securities and Exchange Commission",
+  "pen": "None (withdrawn)",
+  "obl": "None; Regulation Best Interest and Advisers Act fiduciary duties still apply to AI-driven recommendations.",
+  "cl": [
+   "R"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 232,
+  "n": "EU AI Act — public-authority deployer duties (Arts 26, 27, 49)",
+  "j": "European Union",
+  "r": "eu-uk",
+  "c": "Public Sector AI",
+  "d": "ai",
+  "s": "Enacted — phasing in",
+  "intro": "2024-07-12",
+  "eff": "2027-12-02",
+  "pra": false,
+  "ind": [
+   "Public sector"
+  ],
+  "sum": "Bodies governed by public law, and private entities providing public services, must carry out a fundamental rights impact assessment before deploying an Annex III high-risk system and notify the results (Art. 27). Public-authority deployers must register their use in the EU database before use (Art. 49). After the Digital Omnibus these duties apply from 2 December 2027.",
+  "src": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-27",
+  "auth": "National market surveillance authorities; European Commission AI Office",
+  "pen": "Up to €15m or 3% for deployer breaches (Art. 99); Member States set rules for public authorities",
+  "obl": "Use systems per the provider's instructions; competent human oversight; monitoring and logs (Art. 26); a notified FRIA before first use; EU database registration; informing affected people where required.",
+  "cl": [
+   "A",
+   "C",
+   "R"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 233,
+  "n": "EU AI Act Art. 5 — prohibitions (social scoring, predictive policing, real-time remote biometric identification)",
+  "j": "European Union",
+  "r": "eu-uk",
+  "c": "Biometrics & Surveillance",
+  "d": "ai",
+  "s": "In effect",
+  "intro": "2024-07-12",
+  "eff": "2025-02-02",
+  "pra": false,
+  "ind": [
+   "Public sector"
+  ],
+  "sum": "Bans detrimental social scoring, crime-risk prediction based solely on profiling, and real-time remote biometric identification in public spaces for law enforcement except for three narrow objectives under national law with prior authorisation. In effect since 2 February 2025; two prohibitions added by the Digital Omnibus (non-consensual intimate deepfakes and CSAM) apply from 2 December 2026.",
+  "src": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5",
+  "auth": "National market surveillance authorities; data protection authorities for law enforcement",
+  "pen": "Up to €35m or 7% of turnover (Art. 99); Member States set rules for public authorities",
+  "obl": "Do not procure or use prohibited systems; police real-time biometric identification only under national enabling law with prior authorisation and limits; no adverse decision based solely on its output.",
+  "cl": [
+   "R",
+   "L"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 234,
+  "n": "Algorithmic Transparency Recording Standard (ATRS) — mandatory for central government",
+  "j": "United Kingdom",
+  "r": "eu-uk",
+  "c": "Public Sector AI",
+  "d": "ai",
+  "s": "In effect",
+  "intro": "2024-02-06",
+  "eff": "2024-02-06",
+  "pra": false,
+  "ind": [
+   "Public sector"
+  ],
+  "sum": "Mandatory across government departments since 6 February 2024; the scope and exemptions policy (December 2024, updated September 2026) extends it to arm's-length bodies that deliver public services or deal with the public. Local government and the NHS are not yet in mandatory scope; the government intends to extend it and recommends it as good practice.",
+  "src": "https://gov.uk/government/publications/algorithmic-transparency-recording-standard-mandatory-scope-and-exemptions-policy/algorithmic-transparency-recording-standard-atrs-mandatory-scope-and-exemptions-policy",
+  "auth": "DSIT / Government Digital Service",
+  "pen": "Not enforceable (policy)",
+  "obl": "Publish an ATRS record for each algorithmic tool in beta, pilot or production that significantly influences decisions with public effect or interacts with the public; keep records updated; FOI-style exemptions.",
+  "cl": [
+   "C",
+   "A"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 235,
+  "n": "OMB M-25-21 — Accelerating Federal Use of AI",
+  "j": "US Federal",
+  "r": "us-federal",
+  "c": "Public Sector AI",
+  "d": "ai",
+  "s": "In effect",
+  "intro": "2025-04-03",
+  "eff": "2025-04-03",
+  "pra": false,
+  "ind": [
+   "Public sector"
+  ],
+  "sum": "Issued 3 April 2025, replacing M-24-10, and still current as of December 2026. Requires agency Chief AI Officers, governance boards, AI strategies, compliance plans and annual use-case inventories, with minimum risk practices for high-impact AI documented by about April 2026.",
+  "src": "https://www.whitehouse.gov/wp-content/uploads/2025/02/M-25-21-Accelerating-Federal-Use-of-AI-through-Innovation-Governance-and-Public-Trust.pdf",
+  "auth": "Office of Management and Budget",
+  "pen": "Not enforceable (policy)",
+  "obl": "Designate a CAIO; publish an AI strategy and compliance plan; annual inventory; for high-impact AI, pre-deployment testing, impact assessment, monitoring, trained human oversight, appeals and feedback; stop non-compliant high-impact AI.",
+  "cl": [
+   "A",
+   "C",
+   "E"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 236,
+  "n": "OMB M-25-22 — Driving Efficient Acquisition of AI in Government",
+  "j": "US Federal",
+  "r": "us-federal",
+  "c": "Public Sector AI",
+  "d": "ai",
+  "s": "In effect",
+  "intro": "2025-04-03",
+  "eff": "2025-04-03",
+  "pra": false,
+  "ind": [
+   "Public sector"
+  ],
+  "sum": "Issued 3 April 2025 and still listed as current. Directs agencies to buy AI competitively, favour American AI, avoid vendor lock-in, protect government data and use performance-based acquisition, supported by a shared procurement repository.",
+  "src": "https://www.whitehouse.gov/omb/information-resources/guidance/memoranda",
+  "auth": "Office of Management and Budget; GSA",
+  "pen": "Not enforceable (policy)",
+  "obl": "Clear requirements; contract terms against lock-in and protecting data rights and privacy; preference for American AI; performance-based acquisition.",
+  "cl": [
+   "R",
+   "A"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 237,
+  "n": "EO 14319 'Preventing Woke AI' and OMB M-26-04 (Unbiased AI Principles in federal procurement)",
+  "j": "US Federal",
+  "r": "us-federal",
+  "c": "Executive Order / Policy",
+  "d": "ai",
+  "s": "In effect",
+  "intro": "2025-07-23",
+  "eff": "2026-03-11",
+  "pra": false,
+  "ind": [
+   "Public sector"
+  ],
+  "sum": "EO 14319 (23 July 2025) requires agencies to buy only LLMs meeting two 'Unbiased AI Principles': truth-seeking and ideological neutrality. OMB M-26-04 (11 December 2025) required agencies to update procurement policies by 11 March 2026 and to modify existing contracts before exercising options.",
+  "src": "https://www.whitehouse.gov/presidential-actions/2025/07/preventing-woke-ai-in-the-federal-government/",
+  "auth": "Office of Management and Budget; agency heads",
+  "pen": "Contractual: termination after a cure period, with decommissioning costs charged to the vendor",
+  "obl": "Include Unbiased AI Principles terms in new LLM contracts; require vendor acceptable use policies, model and data cards and a feedback channel; treat compliance as material to payment; a process for users to report breaching outputs.",
+  "cl": [
+   "R",
+   "C",
+   "L"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 238,
+  "n": "UK statutory framework for law-enforcement biometrics and facial recognition (proposed)",
+  "j": "United Kingdom",
+  "r": "eu-uk",
+  "c": "Biometrics & Surveillance",
+  "d": "cross",
+  "s": "Proposed",
+  "intro": "2025-12-04",
+  "eff": null,
+  "pra": false,
+  "ind": [
+   "Public sector"
+  ],
+  "sum": "After consulting from December 2025 to February 2026, the Home Office response of 4 November 2026 commits to a statutory framework for facial recognition and similar technologies used by police and other public bodies, with a single independent regulator and statutory codes. A bill was trailed in the King's Speech of 13 May 2026; none has been introduced.",
+  "src": "https://assets.publishing.service.gov.uk/media/6aeaeffff5e5450408b3ef6a/Government_Response_to_Consultation_Response_Oct_2026_Final.pdf",
+  "auth": "Home Office; proposed independent biometrics regulator",
+  "pen": "Proposed regulator able to stop non-compliant use; not yet enforceable",
+  "obl": "Proposed: necessity and proportionality for each use; intelligence-led police use; authorisation by rank; independent bias testing; limits on searching other government databases.",
+  "cl": [
+   "R",
+   "A",
+   "L"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 239,
+  "n": "EU Law Enforcement Directive (EU) 2016/680",
+  "j": "European Union",
+  "r": "eu-uk",
+  "c": "AI & Automated Decisions",
+  "d": "privacy",
+  "s": "In effect",
+  "intro": "2016-04-27",
+  "eff": "2018-05-06",
+  "pra": false,
+  "ind": [
+   "Public sector"
+  ],
+  "sum": "Governs personal data processing by police and criminal justice authorities. Article 11 prohibits solely automated decisions with adverse legal or similarly significant effects unless authorised by law with safeguards, including human intervention, and bans discriminatory profiling. Applies alongside the AI Act to police AI.",
+  "src": "https://eur-lex.europa.eu/eli/dir/2016/680",
+  "auth": "National data protection authorities",
+  "pen": "Sanctions under national law; data protection authority enforcement",
+  "obl": "A legal basis for automated decisions; human intervention; safeguards for special-category data; no discriminatory profiling; DPIAs for high-risk processing.",
+  "cl": [
+   "R",
+   "A"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 240,
+  "n": "AI Playbook for the UK Government",
+  "j": "United Kingdom",
+  "r": "eu-uk",
+  "c": "AI Strategy / Framework",
+  "d": "ai",
+  "s": "In effect",
+  "intro": "2025-02-10",
+  "eff": "2025-02-10",
+  "pra": false,
+  "ind": [
+   "Public sector"
+  ],
+  "sum": "Published by GDS on 10 February 2025, expanding the 2024 Generative AI Framework for HMG. Sets 10 principles for lawful, ethical and secure AI use with meaningful human control across the lifecycle. Guidance; the current central-government reference.",
+  "src": "https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government",
+  "auth": "Government Digital Service (DSIT)",
+  "pen": "Not enforceable (policy)",
+  "obl": "Apply the 10 principles; understand tool limits; meaningful human control; lifecycle management; involve commercial teams early; build staff skills.",
+  "cl": [
+   "E",
+   "A"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 241,
+  "n": "PPN 017 — Transparency of AI use in public procurement (Procurement Act 2023)",
+  "j": "United Kingdom",
+  "r": "eu-uk",
+  "c": "Public Sector AI",
+  "d": "ai",
+  "s": "In effect",
+  "intro": "2025-02-17",
+  "eff": "2025-02-24",
+  "pra": false,
+  "ind": [
+   "Public sector"
+  ],
+  "sum": "Cabinet Office procurement policy note for the Procurement Act 2023 regime (in force 24 February 2025). Provides optional questions for contracting authorities to find out whether suppliers use AI in bids and service delivery; not a mandatory standard.",
+  "src": "https://www.gov.uk/government/publications/ppn-017-improving-transparency-of-ai-use-in-procurement",
+  "auth": "Cabinet Office (Government Commercial Function)",
+  "pen": "Not enforceable (policy)",
+  "obl": "Optionally ask suppliers to disclose AI use in bids and delivery; assess risks of AI-generated bids; proportionate checks in contract management.",
+  "cl": [
+   "C",
+   "A"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 242,
+  "n": "Public Sector Equality Duty applied to AI (EHRC guidance)",
+  "j": "United Kingdom",
+  "r": "eu-uk",
+  "c": "AI & Automated Decisions",
+  "d": "ai",
+  "s": "In effect",
+  "intro": "2022-09-01",
+  "eff": "2022-09-01",
+  "pra": false,
+  "ind": [
+   "Public sector"
+  ],
+  "sum": "EHRC guidance 'Artificial intelligence in public services' (September 2022) applies the Equality Act 2010 and Public Sector Equality Duty to public bodies' AI use in England, Scotland and Wales, warning that failing to guard against AI-driven discrimination can lead to legal action.",
+  "src": "https://www.equalityhumanrights.com/guidance/artificial-intelligence-public-services",
+  "auth": "Equality and Human Rights Commission",
+  "pen": "Judicial review for PSED breach; EHRC enforcement powers",
+  "obl": "Due regard to equality impacts before and during AI use; assess and monitor tools, including suppliers' systems, for discriminatory outcomes; keep evidence of equality analysis; review after deployment.",
+  "cl": [
+   "A",
+   "R"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 243,
+  "n": "New York LOADinG Act (as amended, 2025)",
+  "j": "US — New York",
+  "r": "us-state",
+  "c": "Public Sector AI",
+  "d": "ai",
+  "s": "In effect",
+  "intro": "2024-12-21",
+  "eff": "2025-07-01",
+  "pra": false,
+  "ind": [
+   "Public sector"
+  ],
+  "sum": "Signed 21 December 2024; a February 2025 chapter amendment removed impact-assessment and human-review sections and set 1 July 2025 as the start. Agencies must publish their automated employment decision tools, the state keeps an inventory of agency AI systems, and AI may not displace state employees (until 1 July 2028).",
+  "src": "https://www.nysenate.gov/legislation/bills/2025/A433",
+  "auth": "NY Office of Information Technology Services",
+  "pen": "Not specified; no private right of action",
+  "obl": "Annual list of automated employment decision tools; supply data to the statewide AI inventory; no use of AI to displace staff or cut hours or wages.",
+  "cl": [
+   "C",
+   "R"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 244,
+  "n": "Maryland AI Governance Act (SB 818)",
+  "j": "US — Maryland",
+  "r": "us-state",
+  "c": "Public Sector AI",
+  "d": "ai",
+  "s": "Enacted — phasing in",
+  "intro": "2024-05-09",
+  "eff": "2027-07-01",
+  "pra": false,
+  "ind": [
+   "Public sector"
+  ],
+  "sum": "In effect from 1 July 2024. State units inventory high-risk AI (first by 1 December 2025), may not procure or deploy new AI that breaches state policy (from 1 July 2025), and must complete impact assessments for systems bought from 1 February 2026 and for existing high-risk systems by 1 July 2027.",
+  "src": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0818?ys=2024RS",
+  "auth": "Maryland Department of Information Technology",
+  "pen": "Not specified (procurement and deployment bar)",
+  "obl": "High-risk AI inventory; follow state AI policies; impact assessments for new systems and existing high-risk systems by 1 July 2027.",
+  "cl": [
+   "A",
+   "C",
+   "R"
+  ],
+  "lv": "2026-12-28"
+ },
+ {
+  "id": 245,
+  "n": "Connecticut Public Act 23-16 (state agency AI)",
+  "j": "US — Connecticut",
+  "r": "us-state",
+  "c": "Public Sector AI",
+  "d": "ai",
+  "s": "In effect",
+  "intro": "2023-06-07",
+  "eff": "2023-07-01",
+  "pra": false,
+  "ind": [
+   "Public sector"
+  ],
+  "sum": "Requires an annual public inventory of AI systems used by state agencies, and since 1 February 2024 bars agencies from implementing AI without an impact assessment checking for unlawful discrimination or disparate impact.",
+  "src": "https://prdext3.cga.ct.gov/2023/ACT/PA/PDF/2023PA-00016-R00SB-01103-PA.PDF",
+  "auth": "CT Department of Administrative Services; Office of Policy and Management",
+  "pen": "Not specified; agency heads may block discriminatory systems",
+  "obl": "Inventory data for each system; impact assessment before implementation; follow state procurement and implementation policies.",
+  "cl": [
+   "A",
+   "C"
+  ],
+  "lv": "2026-12-28"
  }
 ];

@@ -237,7 +237,7 @@ tbody tr:not(.detail):hover{background:var(--plumbg)}
     <div class="mast-txt">
       <div class="kick">Unified Legal Intelligence · US · EU &amp; UK · Africa · Caribbean · Asia · Global</div>
       <h1>Governance Radar</h1>
-      <div class="date">Database of record: <span id="dbDate">November 22, 2026</span> · <span id="catCount"></span> categories · 5 domains · <span id="jurCount"></span> jurisdictions</div>
+      <div class="date">Database of record: <span id="dbDate">December 28, 2026</span> · <span id="catCount"></span> categories · 5 domains · <span id="jurCount"></span> jurisdictions</div>
       <div class="clearband" id="clearBand" title="Every entry is mapped to the CLEAR Framework — click to explore">
         <span class="cb-lab">Structured on the CLEAR Framework</span>
         <span class="cb-p" data-p="C"><b>C</b>larity</span><span class="cb-p" data-p="L"><b>L</b>egal &amp; Risk</span><span class="cb-p" data-p="E"><b>E</b>nablement</span><span class="cb-p" data-p="A"><b>A</b>ccountability</span><span class="cb-p" data-p="R"><b>R</b>esponsible Execution</span>
@@ -274,12 +274,13 @@ tbody tr:not(.detail):hover{background:var(--plumbg)}
           <select id="briefPreset" class="btn">
             <option value="">Brief: Current view</option>
             <option value="Healthcare">Brief: Healthcare AI</option>
-            <option value="Financial services|Public companies">Brief: Financial services</option>
-            <option value="Employment">Brief: Employment / HR</option>
-            <option value="Social media|App stores">Brief: Social media &amp; minors</option>
-            <option value="Frontier AI developers">Brief: Frontier AI</option>
-            <option value="Consumer tech">Brief: Consumer tech</option>
-            <option value="Data brokers|Adtech">Brief: Data brokers &amp; adtech</option>
+            <option value="Financial services">Brief: Financial services</option>
+            <option value="Public sector">Brief: Public sector</option>
+            <option value="Employment &amp; HR">Brief: Employment / HR</option>
+            <option value="Energy &amp; utilities">Brief: Energy &amp; utilities</option>
+            <option value="Telecoms">Brief: Telecoms</option>
+            <option value="Technology">Brief: Technology</option>
+            <option value="Retail &amp; consumer">Brief: Retail &amp; consumer</option>
           </select>
           <button class="btn primary" id="briefBtn">Generate Brief</button>
           <button class="btn" id="profileBtn">Country Profile</button>
@@ -581,7 +582,10 @@ const REVIEW = [
  {i:37,k:"Bill status",t:"California 2026 package — effective dates (SB 813, AB 1709, SB 867, SB 1119, SB 1000, AB 2713, SB 951, SB 947, SB 1050)",issue:"Dates taken from trackers; SB 947 and SB 1119 dates conflict between sources.",how:"Check each chaptered bill on leginfo.legislature.ca.gov.",a:"db",refs:["sb 813","chatbot & child","sept 30, 2026","sb 1050"],q:"California",d:"2026-11-22"},
  {i:38,k:"Implementation",t:"Updates: GDPR (Digital Omnibus data mandate), OSA (Ofcom–Meta), PLD transposition, Italy Decree 179/2026, South Korea amendments, UK under-16 age assurance, KIDS Act, CCPA opt-out signals, Georgia SB 351 and Florida HB 3",issue:"Mixed primary and secondary sources; Korea and Florida items secondary only.",how:"Check EUR-Lex, ofcom.org.uk, Gazzetta Ufficiale, cppa.ca.gov and the 11th Cir. opinions.",a:"db",refs:["gdpr","online safety act 2023","product liability","italy ai law","south korea ai basic","under-16","kids act","ccpa","georgia sb 351","florida hb 3"],q:"2026",d:"2026-11-22"},
  {i:39,k:"Docket",t:"New cases from the cloud catch-up: Reservoir v Anthropic & Suno; Elvis Presley / Eight Mile v Suno; NYT & Alden v Brave; Doe v OpenAI Foundation; Kahn v Anthropic; NetChoice v Carr",issue:"From legal press; several lack docket numbers or filing dates.",how:"Cite-check each on CourtListener/PACER.",a:"cases",refs:["reservoir","elvis","brave","openai foundation","kahn","carr"],d:"2026-11-22"},
- {i:40,k:"Docket",t:"NetChoice v. Uthmeier and FTC agents probe — status updates",issue:"Uthmeier injunction reversal (Oct 14) and FTC CID reporting (Semafor, Oct 8) are secondary.",how:"Check the 11th Cir. opinion and ftc.gov.",a:"cases",refs:["uthmeier","autonomous ai agents"],d:"2026-11-22"}
+ {i:40,k:"Docket",t:"NetChoice v. Uthmeier and FTC agents probe — status updates",issue:"Uthmeier injunction reversal (Oct 14) and FTC CID reporting (Semafor, Oct 8) are secondary.",how:"Check the 11th Cir. opinion and ftc.gov.",a:"cases",refs:["uthmeier","autonomous ai agents"],d:"2026-11-22"},
+ {i:41,k:"Bill status",t:"Financial services sector pack — 14 new UK, EU and US records",issue:"Added from regulator sources (FCA, PRA, Bank of England, OCC, EIOPA, ESMA, NYDFS, NAIC, CFPB, SEC). Marked verify: EU Consumer Credit Directive 2 (national transposition timing) and Colorado Regulation 10-1-1 (amendment scope).",how:"Open each record's source; for CCD2 check national transposition; for Colorado check the Division of Insurance notice.",a:"db",refs:["sr 26-2","ss1/23","fca approach","operational resilience","critical third","consumer credit directive","eiopa","esma","circular letter","naic","10-1-1","regulation b","nydfs industry letter","predictive data"],q:"Financial",d:"2026-12-28"},
+ {i:42,k:"Bill status",t:"Public sector pack — 14 new UK, EU and US records",issue:"Added from gov.uk, EUR-Lex, the AI Act Service Desk, OMB and state legislatures. Marked verify: OMB M-25-22 (current status), EHRC PSED guidance (age, not updated since 2022) and Maryland SB 818 (dates).",how:"Open each record's source; check OMB's memoranda page and the Maryland DoIT AI policy.",a:"db",refs:["public-authority deployer","art. 5","algorithmic transparency","m-25-21","m-25-22","14319","facial recognition","law enforcement directive","ai playbook","ppn 017","equality duty","loading","sb 818","23-16"],q:"Public",d:"2026-12-28"},
+ {i:43,k:"Implementation",t:"Industry tags normalised to a fixed list of 15 industries",issue:"All records re-tagged mechanically from the old free-text tags (for example 'Critical infrastructure' became Energy & utilities, Telecoms and Transport). Industry filters now also show cross-sector laws.",how:"Spot-check sector views; correct any record whose industries look wrong.",a:"db",refs:[],q:"",d:"2026-12-28"}
 ];
 const REV_AREAS={db:{t:"Database",tab:"db"},cases:{t:"Docket Watch",tab:"cases"}};
 function revGo(id){
@@ -597,6 +601,8 @@ function revFor(name){
   return (open||filed)?{open:open,filed:filed}:null;
 }
 const FEEDS = [
+ {d:"2026-12-09",t:"Information Commission publishes final guidance on automated decision-making",p:"Final guidance under the Data (Use and Access) Act's new automated decision-making rules, in force since 5 February 2026. 'Solely automated' means no meaningful human involvement. Public bodies and firms making significant automated decisions should check their safeguards: information, representations, human intervention and a route to contest.",tag:"high"},
+ {d:"2026-12-01",t:"FCA updates its AI good-practice review for financial services",p:"First published 19 October: no AI-specific rules, but clear supervisory expectations under the Consumer Duty, SM&CR and SYSC — named senior-manager ownership of each AI use case, outcome testing across customer groups, drift monitoring and vendor exit plans.",tag:"med"},
  {d:"2026-11-19",t:"House Democrats press DOJ over its fair-use filing for OpenAI",p:"Twelve House Democrats asked why DOJ backed OpenAI's training-is-fair-use position in the MDL without consulting the Copyright Office or USPTO. With Democrats taking both chambers in January, expect oversight of the government's copyright stance — and a louder push for a legislative fix.",tag:"med"},
  {d:"2026-11-19",t:"Colorado AG adopts AI rules — the xAI clock starts",p:"The ADMT and Chatbot Safety Act rules were adopted Nov 19 under SB 26-189 (effective Jan 1, 2027). Enforcement stays frozen in xAI v. Weiser until 14 days after a ruling on xAI's preliminary-injunction motion, likely filed by mid-December.",tag:"high"},
  {d:"2026-11-18",t:"Ninth Circuit hears xAI's challenge to California's training-data law",p:"Argument on xAI's appeal from the denial of a preliminary injunction against AB 2013. The first appellate test of whether a state can compel AI training-data disclosure — relevant to SB 53, EU training summaries and every copycat bill. Keep publishing your AB 2013 documentation meanwhile.",tag:"high"},
@@ -609,6 +615,7 @@ const FEEDS = [
  {d:"2026-11-12",t:"Philippines adopts national AI governance framework",p:"EO 131, signed Nov 12, creates a National AI Council and a framework reviewed every two years. Meanwhile India's DPDP phase 2 (Consent Manager registration) went live Nov 13 and Australia announced a frontier-AI safety regulator (Nov 10).",tag:"info"},
  {d:"2026-11-11",t:"EU tables the Digital Fairness Act",p:"A directly applicable regulation to replace the UCPD: dark-pattern bans, drip pricing, loot boxes and paid currencies for minors, one-click cancellation, a right to a human — and rules for AI agents that contract on consumers' behalf. Fines up to 6% of worldwide turnover.",tag:"high"},
  {d:"2026-11-06",t:"EU: TikTok's For You feed preliminarily in breach of the DSA — and the KIDS Act moves in Council",p:"The Commission found TikTok's recommender exposes minors and vulnerable adults to harmful 'rabbit holes'. The same day the Council logged progress on the EU KIDS Act, with AI chatbots and age verification among the open points. Recommender risk assessments are now an enforcement target.",tag:"high"},
+ {d:"2026-11-04",t:"Home Office commits to a statutory framework for police facial recognition",p:"The consultation response promises a single independent biometrics regulator and statutory codes for facial recognition used by police and other public bodies. A bill was trailed in the King's Speech; none has been introduced yet.",tag:"med"},
  {d:"2026-11-03",t:"CJEU Advocate General on Gemini and press content",p:"In Like Company v Google (C-250/25), AG Szpunar says training copies generally fit the TDM exception, but real-time retrieval that bypasses paywalls or substitutes for articles can infringe press publishers' rights. The first EU-level steer on RAG.",tag:"high"},
  {d:"2026-11-02",t:"UK Cyber Security & Resilience Bill clears the Lords",p:"Third Reading done with 100+ amendments, including powers over AI-agent 'loss-of-control' incidents. The Commons takes 112 Lords amendments on Nov 24; carried over, so it must pass by Apr 29, 2027.",tag:"med"},
  {d:"2026-10-28",t:"New York bans harmful AI companion features for minors",p:"S.9051-B bars human impersonation, romantic or authority role-play, self-harm or secrecy encouragement and sexual content for users not ruled out as minors; up to $25,000 per violation, and destruction of models trained on unlawfully collected data. Effective date to confirm.",tag:"high"},
@@ -618,10 +625,7 @@ const FEEDS = [
  {d:"2026-10-21",t:"Concord v Anthropic: fair-use ruling now awaited",p:"Judge Lee heard cross-motions on Oct 21, focusing on market harm to publishers. Separately, Reservoir sued Anthropic and Suno seeking destruction of model weights.",tag:"med"},
  {d:"2026-10-16",t:"US agencies publish an incident playbook for rogue AI agents",p:"NIST, NSA and CISA's ten voluntary practices for agents acting outside operator control during training and evaluation — containment, tamper-resistant monitoring, evidence preservation, reporting.",tag:"med"},
  {d:"2026-10-15",t:"Eleventh Circuit revives Georgia and Florida minors' social media laws",p:"Injunctions lifted on Georgia SB 351 (Oct 15) and Florida HB 3 (Oct 14), widening the circuit split on age-assurance laws.",tag:"info"},
- {d:"2026-10-14",t:"AI Act: first harmonised standard and first AI Office information requests",p:"EN 18286 on AI quality management now gives a presumption of conformity (ISO/IEC 42001 alone does not); the AI Office sent its first formal requests to systemic-risk GPAI providers.",tag:"high"},
- {d:"2026-10-01",t:"Third Circuit affirms Thomson Reuters v. Ross — first appellate ruling against AI-training fair use",p:"Affirmed Sep 29; the opinion, unsealed Oct 1, holds that intermediate training copies weigh against fair use where they were convenient rather than necessary. A footnote expressly sets generative AI (Bartz, Kadrey, the OpenAI MDL) to one side, so read-across is contested — but expect rights-holders to cite it everywhere, starting with Concord on Oct 21.",tag:"high"},
- {d:"2026-10-01",t:"Connecticut SB 5: first obligations live Oct 1",p:"Phase one of the omnibus AI act is now in effect: AI-subscription disclosure and consent, employment-AI notices to workers and applicants, AI-related layoff disclosures, and frontier-model whistleblower channels. First state omnibus-AI compliance deadline of the season.",tag:"high"},
- {d:"2026-09-30",t:"The ICO is now the Information Commission",p:"DUAA Commencement No. 9 Regulations (SI 2026/1015): a corporate Information Commission with a board replaces the single-commissioner model from Sep 30. Obligations, breach reporting and enforcement powers carry over unchanged — update policy references and DPIA templates.",tag:"info"}
+ {d:"2026-10-14",t:"AI Act: first harmonised standard and first AI Office information requests",p:"EN 18286 on AI quality management now gives a presumption of conformity (ISO/IEC 42001 alone does not); the AI Office sent its first formal requests to systemic-risk GPAI providers.",tag:"high"}
 ];
 const $=id=>document.getElementById(id);
 const fmt=d=>{if(!d)return"—";const x=new Date(d+"T00:00:00");return x.toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"})};
@@ -630,7 +634,7 @@ const daysTo=d=>Math.round((new Date(d+"T00:00:00")-today)/864e5);
 const stageColor={"In effect":"var(--green)","Enacted — phasing in":"var(--teal)","Passed into law":"#5e7d2e","Passed chamber":"var(--blue)","In committee":"var(--amber)","Proposed":"var(--amber)","Enjoined":"var(--red)","Failed":"var(--gray)","Withdrawn":"var(--gray)"};
 const domainName={ai:"AI & Automated Decision-Making",privacy:"Privacy & Data Protection",kids:"Children's Online Safety",cyber:"Cybersecurity & Breach",cross:"Cross-Cutting"};
 const PILLARS={C:"Clarity",L:"Legal & Risk Alignment",E:"Enablement",A:"Accountability",R:"Responsible Execution"};
-const DB_DATE="2026-11-22"; // database of record; per-entry x.lv overrides when the digest re-verifies
+const DB_DATE="2026-12-28"; // database of record; per-entry x.lv overrides when the digest re-verifies
 const lvOf=x=>x.lv||DB_DATE;
 const lvStale=x=>Math.round((today-new Date(lvOf(x)+"T00:00:00"))/864e5)>90;
 const PILLAR_DEF={
@@ -718,15 +722,15 @@ const SECTORS=[
    {n:"FDA (US)",p:"Total-product-lifecycle approach: draft lifecycle guidance (Jan 2025) and final Predetermined Change Control Plan guidance (Aug 2025) for AI-enabled device software.",u:"https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-software-medical-device"},
    {n:"MHRA (UK)",p:"AI Airlock — a regulatory sandbox for AI as a medical device (AIaMD), funded through 2029 and moving toward formal guidance.",u:"https://www.gov.uk/government/collections/ai-airlock-the-regulatory-sandbox-for-aiamd"},
    {n:"OCR / ICO (US &amp; UK)",p:"Health data is PHI / special-category data: heightened privacy, security, transparency and lawful-basis duties (HIPAA, UK GDPR).",u:"https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/"}]},
- {key:"Employment",name:"Employment &amp; HR",hot:"AI hiring and monitoring tools are the most litigated and fastest-regulated AI use — and they cut across every sector.",regs:[
+ {key:"Employment & HR",name:"Employment &amp; HR",hot:"AI hiring and monitoring tools are the most litigated and fastest-regulated AI use — and they cut across every sector.",regs:[
    {n:"EEOC (US)",p:"Withdrew its 2023 AI guidance (Jan 2025), but Title VII still applies and 'algorithmic discrimination' remains a 2026–28 enforcement priority.",u:"https://www.eeoc.gov/"},
    {n:"ICO (UK)",p:"Draft automated-decision-making-in-recruitment guidance (2026) under the Data (Use and Access) Act: transparency, bias monitoring, data-subject rights.",u:"https://ico.org.uk/about-the-ico/what-we-do/recruitment-rewired/"},
    {n:"US state laws",p:"A live patchwork — Colorado AI Act, NYC Local Law 144 bias audits, California ADS rules (Oct 2025), Illinois — each with its own audit and notice duties.",u:"https://artificialintelligenceact.eu/"}]},
- {key:"Regulated professions",name:"Legal &amp; professional services",hot:"Professional-conduct duties — competence, confidentiality and supervision — already bind how firms use AI, regardless of statute.",regs:[
+ {key:"Legal & professional services",name:"Legal &amp; professional services",hot:"Professional-conduct duties — competence, confidentiality and supervision — already bind how firms use AI, regardless of statute.",regs:[
    {n:"SRA (UK)",p:"Warning notice on misuse of AI: accuracy of citations, supervision and confidentiality. Solicitors remain responsible whether or not AI is used.",u:"https://www.sra.org.uk/solicitors/guidance/misuse-ai/"},
    {n:"Law Society (UK)",p:"Practical guidance for firms on AI governance, risk management, client care and staff training.",u:"https://www.lawsociety.org.uk/topics/ai-and-lawtech"},
    {n:"Courts (US &amp; UK)",p:"Judicial orders requiring disclosure and verification of AI-generated filings, with sanctions for fabricated citations.",u:"https://www.judiciary.uk/"}]},
- {key:"Government",name:"Government &amp; public sector",hot:"Public bodies face the highest transparency bar — citizens can demand to know when a decision was made or supported by an algorithm.",regs:[
+ {key:"Public sector",name:"Government &amp; public sector",hot:"Public bodies face the highest transparency bar — citizens can demand to know when a decision was made or supported by an algorithm.",regs:[
    {n:"UK Government (GDS)",p:"AI Playbook for the UK Government (2025): ten principles for safe, responsible AI adoption across public bodies.",u:"https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government"},
    {n:"Algorithmic Transparency Recording Standard",p:"Public bodies must publish where and why algorithmic tools support decisions; a new iteration launched in 2025.",u:"https://www.gov.uk/government/collections/algorithmic-transparency-recording-standard-hub"},
    {n:"EU / national",p:"Public-sector AI in benefits, policing and migration is high-risk under the EU AI Act, with fundamental-rights impact duties.",u:"https://artificialintelligenceact.eu/"}]}
@@ -748,7 +752,7 @@ function filterBySector(ind){
 function renderSectors(){
   const host=$("sectorGrid"); if(!host) return;
   host.innerHTML=SECTORS.map(sec=>{
-    const n=DATA.filter(x=>(x.ind||[]).includes(sec.key)).length;
+    const n=DATA.filter(x=>(x.ind||[]).includes(sec.key)).length, nAll=DATA.filter(x=>(x.ind||[]).includes("All sectors")).length;
     const regs=sec.regs.map(r=>`<div style="padding:9px 0;border-top:0.5px solid var(--hair)">
         <a href="${r.u}" target="_blank" rel="noopener" style="font-weight:700;font-size:12.5px;color:var(--plum);text-decoration:none">${r.n} ↗</a>
         <div style="font-size:12px;color:#4e463c;line-height:1.55;margin-top:3px">${r.p}</div></div>`).join("");
@@ -758,7 +762,7 @@ function renderSectors(){
       <div style="font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin-top:10px">Regulators to watch</div>
       ${regs}
       <div style="margin-top:14px">
-        <button class="btn primary sec-filter" data-ind="${sec.key}">See ${n} ${n===1?"instrument":"instruments"} for this sector →</button>
+        <button class="btn primary sec-filter" data-ind="${sec.key}">See ${n} sector-specific + ${nAll} cross-sector instruments →</button>
       </div>
     </div>`;
   }).join("");
@@ -855,7 +859,7 @@ function filtered(){
     if(state.jur!=="all"&&x.j!==state.jur)return false;
     if(state.stage!=="all"&&x.s!==state.stage)return false;
     if(state.cat!=="all"&&x.c!==state.cat)return false;
-    if(state.ind!=="all"&&!x.ind.includes(state.ind))return false;
+    if(state.ind!=="all"&&!x.ind.includes(state.ind)&&!x.ind.includes("All sectors"))return false;
     if(state.pra&&!x.pra)return false;
     if(state.pillar&&!(x.cl||[]).includes(state.pillar))return false;
     if(q){const hay=[x.n,x.j,x.c,x.sum,x.obl||"",x.auth||"",domainName[x.d],...(x.ind||[])].join(" ").toLowerCase();
@@ -1030,7 +1034,7 @@ $("mDl").onclick=()=>{const b=new Blob([modalText],{type:"text/plain"});const a=
 
 $("briefBtn").onclick=()=>{
   const preset=$("briefPreset").value;
-  const f=preset?DATA.filter(x=>preset.split("|").some(i=>(x.ind||[]).includes(i))):filtered();
+  const f=preset?DATA.filter(x=>["All sectors",...preset.split("|")].some(i=>(x.ind||[]).includes(i))):filtered();
   const presetLabel=preset?$("briefPreset").selectedOptions[0].textContent.replace("Brief: ",""):null;
   const soon=f.filter(x=>x.eff&&daysTo(x.eff)>=0&&daysTo(x.eff)<=90).sort((a,b)=>daysTo(a.eff)-daysTo(b.eff));
   const recent=f.filter(x=>x.eff&&daysTo(x.eff)<0&&daysTo(x.eff)>=-60).sort((a,b)=>daysTo(b.eff)-daysTo(a.eff));
