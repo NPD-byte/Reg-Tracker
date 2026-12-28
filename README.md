@@ -1,6 +1,6 @@
 # Governance Radar — Yunique AI
 
-Regulatory intelligence for AI, privacy, children's online safety and cybersecurity: 200+ laws, bills and frameworks across 80+ jurisdictions (US federal and state, EU & UK, Africa, Caribbean, Asia and global), plus an AI litigation docket watch. Every instrument and case is mapped to the **CLEAR™ Framework** (Clarity · Legal & Risk Alignment · Enablement · Accountability · Responsible Execution).
+Regulatory intelligence for AI, privacy, children's online safety and cybersecurity: 200+ laws, bills and frameworks across 80+ jurisdictions (US federal and state, EU & UK, Africa, Caribbean, Asia and global), plus an AI litigation docket watch. Every instrument and case is mapped to the **CLEAR Framework** (Clarity · Legal & Risk Alignment · Enablement · Accountability · Responsible Execution).
 
 Built and maintained by [Yunique AI](https://yuniqueai.com).
 
@@ -16,8 +16,6 @@ For information only — not legal advice. Stages, dates, penalties and docket d
 
 © 2025–2026 Yunique AI. All rights reserved.
 
-The Governance Radar — including its database, summaries, CLEAR™ mappings, design and code — is proprietary. No licence is granted to copy, reproduce, redistribute, resell, or use it to build or train other products or datasets without Yunique AI's prior written permission. Access for subscribers and pilot partners is governed by their agreement with Yunique AI.
-
-CLEAR™ is a trademark of Yunique AI.
+The Governance Radar — including its database, summaries, CLEAR mappings, design and code — is proprietary. No licence is granted to copy, reproduce, redistribute, resell, or use it to build or train other products or datasets without Yunique AI's prior written permission. Access for subscribers and pilot partners is governed by their agreement with Yunique AI.
 
 For access or licensing enquiries: yunique@yuniqueai.com
